@@ -1,24 +1,33 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "subscriber_count": 466000,
-  "view_count": 32190850,
+  "view_count": 32194384,
   "video_count": 452,
   "top_videos_30d": [
     {
       "id": "uUD1faSPXb4",
       "title": "CarX Street - Xbox Black Friday Sale",
       "published_at": "2026-11-20T16:05:52Z",
-      "views": 46387,
-      "likes": 128,
+      "views": 46513,
+      "likes": 130,
       "comments": 26,
       "url": "https://youtube.com/watch?v=uUD1faSPXb4"
+    },
+    {
+      "id": "83DsNdlI4ME",
+      "title": "👀 What's next for the CarX Street update?",
+      "published_at": "2026-12-07T14:20:44Z",
+      "views": 14299,
+      "likes": 1123,
+      "comments": 216,
+      "url": "https://youtube.com/watch?v=83DsNdlI4ME"
     },
     {
       "id": "hhf5HCm_8pw",
       "title": "CarX Rally - Weather Conditions Showcase",
       "published_at": "2026-12-02T20:30:08Z",
-      "views": 12798,
-      "likes": 284,
+      "views": 13150,
+      "likes": 293,
       "comments": 37,
       "url": "https://youtube.com/watch?v=hhf5HCm_8pw"
     },
@@ -26,7 +35,7 @@
       "id": "Ulk0Ayza0Pg",
       "title": "CarX Drift Racing 3: 1.18.0 Developer Stream",
       "published_at": "2026-11-13T04:04:38Z",
-      "views": 11163,
+      "views": 11170,
       "likes": 131,
       "comments": 24,
       "url": "https://youtube.com/watch?v=Ulk0Ayza0Pg"
@@ -35,17 +44,17 @@
       "id": "ESzbCe7HkUE",
       "title": "CarX Drift Racing 3 - Official 1.19.0 Update Trailer",
       "published_at": "2026-11-25T14:00:08Z",
-      "views": 10396,
-      "likes": 166,
-      "comments": 58,
+      "views": 10552,
+      "likes": 167,
+      "comments": 59,
       "url": "https://youtube.com/watch?v=ESzbCe7HkUE"
     },
     {
       "id": "UfGRMX9KmwU",
       "title": "So what you can do with livery editor in CarX Drift Racing 3? Everything!",
       "published_at": "2026-11-10T16:07:52Z",
-      "views": 6571,
-      "likes": 228,
+      "views": 6724,
+      "likes": 231,
       "comments": 22,
       "url": "https://youtube.com/watch?v=UfGRMX9KmwU"
     },
@@ -53,8 +62,8 @@
       "id": "pFx0NkOJB3E",
       "title": "CarX Drift Racing 3: Обновление 1.19.0 с разработчиками",
       "published_at": "2026-11-26T04:03:49Z",
-      "views": 6246,
-      "likes": 77,
+      "views": 6271,
+      "likes": 78,
       "comments": 7,
       "url": "https://youtube.com/watch?v=pFx0NkOJB3E"
     },
@@ -62,8 +71,8 @@
       "id": "asvp88SrcK8",
       "title": "New CarX Drift Racing 3 update!",
       "published_at": "2026-11-27T11:44:47Z",
-      "views": 5883,
-      "likes": 196,
+      "views": 6209,
+      "likes": 203,
       "comments": 13,
       "url": "https://youtube.com/watch?v=asvp88SrcK8"
     },
@@ -71,8 +80,8 @@
       "id": "LxSFEY7pi6c",
       "title": "The most popular custom map...",
       "published_at": "2026-11-12T09:53:57Z",
-      "views": 5812,
-      "likes": 195,
+      "views": 5924,
+      "likes": 197,
       "comments": 27,
       "url": "https://youtube.com/watch?v=LxSFEY7pi6c"
     },
@@ -80,19 +89,10 @@
       "id": "5QUOxPiG27Q",
       "title": "CarX Drift Racing 3: Huge new update with developers!",
       "published_at": "2026-11-27T03:47:02Z",
-      "views": 5132,
-      "likes": 76,
+      "views": 5201,
+      "likes": 77,
       "comments": 13,
       "url": "https://youtube.com/watch?v=5QUOxPiG27Q"
-    },
-    {
-      "id": "tXdSkYgCAGI",
-      "title": "CarX Drift Racing Online 2: Real-Time Top-32 with developers (Ru + Eng)",
-      "published_at": "2026-11-28T03:19:02Z",
-      "views": 4954,
-      "likes": 54,
-      "comments": 2,
-      "url": "https://youtube.com/watch?v=tXdSkYgCAGI"
     }
   ],
   "all_time_videos": [
@@ -100,7 +100,7 @@
       "id": "0tdeegiiXP0",
       "title": "CarX Drift Racing game promo",
       "published_at": "2015-04-27T19:02:53Z",
-      "views": 9227658,
+      "views": 9227665,
       "likes": 3317,
       "comments": 165,
       "url": "https://youtube.com/watch?v=0tdeegiiXP0"
@@ -109,7 +109,7 @@
       "id": "tGg_Xn2zf2g",
       "title": "\"CarX Drift Racing\" game for iOS and Androids",
       "published_at": "2014-02-15T12:59:40Z",
-      "views": 6048532,
+      "views": 6048539,
       "likes": 3880,
       "comments": 360,
       "url": "https://youtube.com/watch?v=tGg_Xn2zf2g"
@@ -118,7 +118,7 @@
       "id": "YOdnJtl3tXI",
       "title": "CarX Street Gameplay",
       "published_at": "2022-04-22T14:39:26Z",
-      "views": 2792408,
+      "views": 2792451,
       "likes": 33184,
       "comments": 2810,
       "url": "https://youtube.com/watch?v=YOdnJtl3tXI"
@@ -127,7 +127,7 @@
       "id": "zCHxo7goXUE",
       "title": "CarX Drift Racing 2 Gameplay",
       "published_at": "2018-11-30T15:01:07Z",
-      "views": 2479871,
+      "views": 2479934,
       "likes": 3589,
       "comments": 169,
       "url": "https://youtube.com/watch?v=zCHxo7goXUE"
@@ -136,7 +136,7 @@
       "id": "h1GuwyroVHA",
       "title": "CarX Drift Racing 3: Car Damage Demo",
       "published_at": "2023-12-11T09:51:12Z",
-      "views": 497639,
+      "views": 497670,
       "likes": 8681,
       "comments": 805,
       "url": "https://youtube.com/watch?v=h1GuwyroVHA"
@@ -145,8 +145,8 @@
       "id": "PycHBg7dGZ4",
       "title": "CarX Street PC - Official Gameplay Trailer",
       "published_at": "2024-08-27T12:35:35Z",
-      "views": 444495,
-      "likes": 11911,
+      "views": 444556,
+      "likes": 11912,
       "comments": 1795,
       "url": "https://youtube.com/watch?v=PycHBg7dGZ4"
     },
@@ -154,7 +154,7 @@
       "id": "JijLrJVJMTc",
       "title": "CarX Street First Look",
       "published_at": "2021-11-10T17:10:14Z",
-      "views": 325510,
+      "views": 325513,
       "likes": 11695,
       "comments": 898,
       "url": "https://youtube.com/watch?v=JijLrJVJMTc"
@@ -163,7 +163,7 @@
       "id": "9WJJ9BbQ9PM",
       "title": "CarX Rally - Official Announcement Trailer",
       "published_at": "2026-09-09T13:27:31Z",
-      "views": 294510,
+      "views": 294638,
       "likes": 6401,
       "comments": 996,
       "url": "https://youtube.com/watch?v=9WJJ9BbQ9PM"
@@ -172,7 +172,7 @@
       "id": "Ht3Ce6g16rs",
       "title": "CarX Drift Racing 3 - Official Announcement Teaser",
       "published_at": "2023-10-11T13:01:21Z",
-      "views": 288781,
+      "views": 288782,
       "likes": 7303,
       "comments": 679,
       "url": "https://youtube.com/watch?v=Ht3Ce6g16rs"
@@ -181,8 +181,8 @@
       "id": "vEU_q3qSmVA",
       "title": "CarX Rally Gameplay Trailer",
       "published_at": "2024-05-20T11:49:59Z",
-      "views": 279806,
-      "likes": 1146,
+      "views": 279855,
+      "likes": 1145,
       "comments": 186,
       "url": "https://youtube.com/watch?v=vEU_q3qSmVA"
     },
@@ -190,8 +190,8 @@
       "id": "gKQ8TM-ivkw",
       "title": "CarX Street - Official Console Gameplay Trailer",
       "published_at": "2025-06-04T09:58:31Z",
-      "views": 265570,
-      "likes": 9805,
+      "views": 265604,
+      "likes": 9807,
       "comments": 1130,
       "url": "https://youtube.com/watch?v=gKQ8TM-ivkw"
     },
@@ -199,7 +199,7 @@
       "id": "jcIwFzNuC1Y",
       "title": "New CarX Drift Racing Online trailer",
       "published_at": "2021-03-17T13:45:17Z",
-      "views": 233783,
+      "views": 233839,
       "likes": 3933,
       "comments": 251,
       "url": "https://youtube.com/watch?v=jcIwFzNuC1Y"
@@ -208,8 +208,8 @@
       "id": "Gv_DmXbmqPY",
       "title": "CarX Drift Racing game author KILLS rear tires on his 350hp Nissan Skyline R34 GTT",
       "published_at": "2014-04-03T12:29:51Z",
-      "views": 220824,
-      "likes": 3869,
+      "views": 220825,
+      "likes": 3870,
       "comments": 338,
       "url": "https://youtube.com/watch?v=Gv_DmXbmqPY"
     },
@@ -217,7 +217,7 @@
       "id": "Km2eMOQfm7Q",
       "title": "CarX Street - PC Version Official Teaser",
       "published_at": "2024-01-19T15:29:19Z",
-      "views": 198312,
+      "views": 198313,
       "likes": 6826,
       "comments": 863,
       "url": "https://youtube.com/watch?v=Km2eMOQfm7Q"
@@ -226,8 +226,8 @@
       "id": "80_hTMDDtng",
       "title": "CarX Rally - Damage System Demo",
       "published_at": "2026-10-16T15:49:37Z",
-      "views": 195173,
-      "likes": 3103,
+      "views": 195408,
+      "likes": 3105,
       "comments": 583,
       "url": "https://youtube.com/watch?v=80_hTMDDtng"
     },
@@ -235,7 +235,7 @@
       "id": "GFK9hB0jKHI",
       "title": "CarX Drift Racing 2 Trailer (Short)",
       "published_at": "2020-04-17T14:10:17Z",
-      "views": 169149,
+      "views": 169153,
       "likes": 755,
       "comments": 19,
       "url": "https://youtube.com/watch?v=GFK9hB0jKHI"
@@ -244,9 +244,9 @@
       "id": "u4lMq4B32dY",
       "title": "🔥CarX Street Redline Shift Update is here! #carxstreet #carxtechnologies",
       "published_at": "2026-09-11T11:19:26Z",
-      "views": 168440,
-      "likes": 3274,
-      "comments": 295,
+      "views": 168559,
+      "likes": 3277,
+      "comments": 296,
       "url": "https://youtube.com/watch?v=u4lMq4B32dY"
     },
     {
@@ -262,7 +262,7 @@
       "id": "fpnsZEIwLwE",
       "title": "CarX Street Release Trailer (iOS).",
       "published_at": "2022-11-17T12:04:34Z",
-      "views": 159389,
+      "views": 159395,
       "likes": 4541,
       "comments": 1054,
       "url": "https://youtube.com/watch?v=fpnsZEIwLwE"
@@ -271,7 +271,7 @@
       "id": "WNDcRT_eysk",
       "title": "CarX 2.0 official trailer",
       "published_at": "2012-03-07T12:46:41Z",
-      "views": 155163,
+      "views": 155166,
       "likes": 1777,
       "comments": 108,
       "url": "https://youtube.com/watch?v=WNDcRT_eysk"
@@ -280,7 +280,7 @@
       "id": "NhrJUNStlf4",
       "title": "CarX Drift Racing 3: Customization Demo",
       "published_at": "2023-12-08T10:47:44Z",
-      "views": 150198,
+      "views": 150227,
       "likes": 3639,
       "comments": 398,
       "url": "https://youtube.com/watch?v=NhrJUNStlf4"
@@ -289,7 +289,7 @@
       "id": "gtl2q1gLbGY",
       "title": "CarX Drift Racing 3: Official Teaser",
       "published_at": "2024-09-26T08:34:57Z",
-      "views": 135859,
+      "views": 135861,
       "likes": 3254,
       "comments": 438,
       "url": "https://youtube.com/watch?v=gtl2q1gLbGY"
@@ -298,7 +298,7 @@
       "id": "IU-nssPEz2Q",
       "title": "CarX Street - Official Speedway Update 1.4.0 Trailer",
       "published_at": "2024-07-24T12:00:22Z",
-      "views": 128302,
+      "views": 128316,
       "likes": 3769,
       "comments": 579,
       "url": "https://youtube.com/watch?v=IU-nssPEz2Q"
@@ -307,7 +307,7 @@
       "id": "hMm_Rkeg4wY",
       "title": "CarX Street PC - Official Launch Trailer",
       "published_at": "2024-08-29T07:16:52Z",
-      "views": 127698,
+      "views": 127705,
       "likes": 2097,
       "comments": 450,
       "url": "https://youtube.com/watch?v=hMm_Rkeg4wY"
@@ -316,7 +316,7 @@
       "id": "2GsMSPHTEmY",
       "title": "CarX Street - Redline Shift Update Teaser",
       "published_at": "2026-08-28T20:56:43Z",
-      "views": 117096,
+      "views": 117117,
       "likes": 1547,
       "comments": 364,
       "url": "https://youtube.com/watch?v=2GsMSPHTEmY"
@@ -334,7 +334,7 @@
       "id": "N2Vu8zM0xbY",
       "title": "CarX Street Mobile - Official Trailer",
       "published_at": "2026-07-28T14:11:50Z",
-      "views": 82140,
+      "views": 82227,
       "likes": 1558,
       "comments": 577,
       "url": "https://youtube.com/watch?v=N2Vu8zM0xbY"
@@ -343,7 +343,7 @@
       "id": "BPxs9NyV-z4",
       "title": "CarX Street - PC Version Official Teaser №2.",
       "published_at": "2024-07-26T14:30:10Z",
-      "views": 81317,
+      "views": 81320,
       "likes": 3300,
       "comments": 616,
       "url": "https://youtube.com/watch?v=BPxs9NyV-z4"
@@ -352,7 +352,7 @@
       "id": "BPxs9NyV-z4",
       "title": "CarX Street - PC Version Official Teaser №2.",
       "published_at": "2024-07-26T14:30:10Z",
-      "views": 81317,
+      "views": 81320,
       "likes": 3300,
       "comments": 616,
       "url": "https://youtube.com/watch?v=BPxs9NyV-z4"
@@ -361,16 +361,16 @@
       "id": "_guqmHXWMUM",
       "title": "CarX Rally - Official Announcement Trailer",
       "published_at": "2026-10-08T10:27:31Z",
-      "views": 80887,
-      "likes": 2000,
-      "comments": 144,
+      "views": 80979,
+      "likes": 2005,
+      "comments": 146,
       "url": "https://youtube.com/watch?v=_guqmHXWMUM"
     },
     {
       "id": "4whkZX0gEv0",
       "title": "CarX Street: Official Update 1.0.0 Trailer",
       "published_at": "2023-09-22T11:48:09Z",
-      "views": 79546,
+      "views": 79548,
       "likes": 2566,
       "comments": 470,
       "url": "https://youtube.com/watch?v=4whkZX0gEv0"
@@ -379,7 +379,7 @@
       "id": "UJbVm4ljvwk",
       "title": "CarX Drift Racing 3: Release Date Reveal",
       "published_at": "2024-11-22T07:35:43Z",
-      "views": 79069,
+      "views": 79072,
       "likes": 2594,
       "comments": 553,
       "url": "https://youtube.com/watch?v=UJbVm4ljvwk"
@@ -388,7 +388,7 @@
       "id": "dQI9TLB8v4o",
       "title": "CarX Street - Redline Shift Update Official Trailer",
       "published_at": "2026-09-03T12:16:21Z",
-      "views": 78134,
+      "views": 78161,
       "likes": 2004,
       "comments": 448,
       "url": "https://youtube.com/watch?v=dQI9TLB8v4o"
@@ -397,8 +397,8 @@
       "id": "BR0NGvdaMHY",
       "title": "CarX Street - Official Christmas 1.2.0 Update Trailer",
       "published_at": "2023-12-21T15:00:16Z",
-      "views": 74674,
-      "likes": 3034,
+      "views": 74682,
+      "likes": 3035,
       "comments": 539,
       "url": "https://youtube.com/watch?v=BR0NGvdaMHY"
     },
@@ -406,7 +406,7 @@
       "id": "I3_bB6THbBY",
       "title": "CarX Drift Racing 3: Release Date Reveal.",
       "published_at": "2024-11-22T15:08:51Z",
-      "views": 72986,
+      "views": 73015,
       "likes": 3626,
       "comments": 154,
       "url": "https://youtube.com/watch?v=I3_bB6THbBY"
@@ -424,7 +424,7 @@
       "id": "jT2aBdWdBMs",
       "title": "CarX Drift Racing Online 2 - Official Announcement Trailer",
       "published_at": "2025-08-27T14:04:45Z",
-      "views": 69920,
+      "views": 69928,
       "likes": 2567,
       "comments": 522,
       "url": "https://youtube.com/watch?v=jT2aBdWdBMs"
@@ -433,7 +433,7 @@
       "id": "hWbrGysg09o",
       "title": "CarX Street PC - Official Announcement Trailer",
       "published_at": "2024-08-15T08:30:28Z",
-      "views": 67783,
+      "views": 67784,
       "likes": 3579,
       "comments": 649,
       "url": "https://youtube.com/watch?v=hWbrGysg09o"
@@ -442,7 +442,7 @@
       "id": "o37PvvCsXu0",
       "title": "CarX Street - Wangan Highways Update Official Trailer",
       "published_at": "2026-06-05T14:00:06Z",
-      "views": 67201,
+      "views": 67207,
       "likes": 2139,
       "comments": 523,
       "url": "https://youtube.com/watch?v=o37PvvCsXu0"
@@ -451,7 +451,16 @@
       "id": "7xLksLkeBY4",
       "title": "CarX Street - Official 1.3.0 Update Trailer",
       "published_at": "2024-03-27T13:28:38Z",
-      "views": 64145,
+      "views": 64151,
+      "likes": 2518,
+      "comments": 636,
+      "url": "https://youtube.com/watch?v=7xLksLkeBY4"
+    },
+    {
+      "id": "7xLksLkeBY4",
+      "title": "CarX Street - Official 1.3.0 Update Trailer",
+      "published_at": "2024-03-27T13:28:38Z",
+      "views": 64151,
       "likes": 2518,
       "comments": 636,
       "url": "https://youtube.com/watch?v=7xLksLkeBY4"
@@ -460,7 +469,7 @@
       "id": "C5qq5Jmz7mk",
       "title": "Car X Drift Racing 2 New Trailer.",
       "published_at": "2020-03-03T09:28:30Z",
-      "views": 62069,
+      "views": 62075,
       "likes": 569,
       "comments": 0,
       "url": "https://youtube.com/watch?v=C5qq5Jmz7mk"
@@ -487,7 +496,7 @@
       "id": "oz-jBljb9kI",
       "title": "CarX Street Mobile - Gameplay Trailer",
       "published_at": "2025-07-28T10:33:49Z",
-      "views": 55650,
+      "views": 55680,
       "likes": 1202,
       "comments": 307,
       "url": "https://youtube.com/watch?v=oz-jBljb9kI"
@@ -496,7 +505,7 @@
       "id": "fEJNLkkkg5s",
       "title": "CarX Drift Racing 2: 1.30.0 Update",
       "published_at": "2023-12-23T08:55:14Z",
-      "views": 55101,
+      "views": 55104,
       "likes": 2221,
       "comments": 168,
       "url": "https://youtube.com/watch?v=fEJNLkkkg5s"
@@ -505,8 +514,8 @@
       "id": "_RfVHuMV8oc",
       "title": "CarX Drift Racing 3: Release Trailer  #carxtechnologies #carx #carxdriftracing3",
       "published_at": "2024-12-06T06:48:04Z",
-      "views": 53419,
-      "likes": 3225,
+      "views": 53433,
+      "likes": 3226,
       "comments": 115,
       "url": "https://youtube.com/watch?v=_RfVHuMV8oc"
     },
@@ -514,7 +523,7 @@
       "id": "jsn5Pi42eeM",
       "title": "CarX Street - Official Showdown Update Trailer",
       "published_at": "2025-12-22T11:39:48Z",
-      "views": 49975,
+      "views": 49997,
       "likes": 1853,
       "comments": 428,
       "url": "https://youtube.com/watch?v=jsn5Pi42eeM"
@@ -523,7 +532,7 @@
       "id": "fjsHeiFSq2s",
       "title": "CarX Drift Racing 3: Tuning Demo",
       "published_at": "2024-02-28T09:02:24Z",
-      "views": 49913,
+      "views": 49915,
       "likes": 2052,
       "comments": 255,
       "url": "https://youtube.com/watch?v=fjsHeiFSq2s"
@@ -532,7 +541,7 @@
       "id": "8ZsmCsGqRds",
       "title": "CarX Street - Official Trailer of the Frosty Overdrive 1.8.0 Update",
       "published_at": "2024-12-20T13:00:11Z",
-      "views": 49626,
+      "views": 49631,
       "likes": 2125,
       "comments": 453,
       "url": "https://youtube.com/watch?v=8ZsmCsGqRds"
@@ -541,7 +550,7 @@
       "id": "J1bFI9M2sn0",
       "title": "CarX Rally - Official Asco Trailer",
       "published_at": "2026-09-30T15:30:10Z",
-      "views": 49542,
+      "views": 49569,
       "likes": 1066,
       "comments": 176,
       "url": "https://youtube.com/watch?v=J1bFI9M2sn0"
@@ -559,8 +568,8 @@
       "id": "d4OXjEkeBuk",
       "title": "Celebrating 10 Years of Games - CarX Technologies Steam Anniversary Sale",
       "published_at": "2026-11-02T13:59:10Z",
-      "views": 48726,
-      "likes": 408,
+      "views": 48757,
+      "likes": 409,
       "comments": 87,
       "url": "https://youtube.com/watch?v=d4OXjEkeBuk"
     },
@@ -568,7 +577,7 @@
       "id": "gZjBsi03kxE",
       "title": "CarX Street 0.9.3 Update",
       "published_at": "2023-08-07T07:24:29Z",
-      "views": 47870,
+      "views": 47873,
       "likes": 1972,
       "comments": 475,
       "url": "https://youtube.com/watch?v=gZjBsi03kxE"
@@ -577,8 +586,8 @@
       "id": "gF2hkCu0lWU",
       "title": "CarX Drift Racing Online 2: Official Early Access Gameplay Trailer",
       "published_at": "2026-04-22T15:19:51Z",
-      "views": 47237,
-      "likes": 1601,
+      "views": 47344,
+      "likes": 1607,
       "comments": 255,
       "url": "https://youtube.com/watch?v=gF2hkCu0lWU"
     },
@@ -586,7 +595,7 @@
       "id": "jIpKM7JQuWE",
       "title": "@MOZARacing & @CarX_Technologies: Moza R3 DD Racing Bundle for Xbox and PC! #mozaracing #carx",
       "published_at": "2024-06-19T08:29:41Z",
-      "views": 46831,
+      "views": 46850,
       "likes": 1210,
       "comments": 61,
       "url": "https://youtube.com/watch?v=jIpKM7JQuWE"
@@ -595,8 +604,8 @@
       "id": "uUD1faSPXb4",
       "title": "CarX Street - Xbox Black Friday Sale",
       "published_at": "2026-11-20T16:05:52Z",
-      "views": 46387,
-      "likes": 128,
+      "views": 46513,
+      "likes": 130,
       "comments": 26,
       "url": "https://youtube.com/watch?v=uUD1faSPXb4"
     },
@@ -604,8 +613,8 @@
       "id": "7EhZpYlvOFc",
       "title": "Choose your first car wisely! #carxstreet",
       "published_at": "2025-06-17T15:23:13Z",
-      "views": 46059,
-      "likes": 1803,
+      "views": 46105,
+      "likes": 1805,
       "comments": 122,
       "url": "https://youtube.com/watch?v=7EhZpYlvOFc"
     },
@@ -613,8 +622,8 @@
       "id": "rxEndo9UEq8",
       "title": "CarX Drift Racing 3: Tandem",
       "published_at": "2025-01-15T15:35:25Z",
-      "views": 45373,
-      "likes": 2458,
+      "views": 45469,
+      "likes": 2460,
       "comments": 74,
       "url": "https://youtube.com/watch?v=rxEndo9UEq8"
     },
@@ -622,8 +631,8 @@
       "id": "RubGPhgfO8A",
       "title": "CarX Drift Racing 2: 1.34.0 Update",
       "published_at": "2024-10-31T09:30:50Z",
-      "views": 42716,
-      "likes": 1484,
+      "views": 42719,
+      "likes": 1485,
       "comments": 139,
       "url": "https://youtube.com/watch?v=RubGPhgfO8A"
     },
@@ -631,7 +640,7 @@
       "id": "MApuCmrfYSs",
       "title": "CarX Street - Official Dynamic Weather Update Trailer",
       "published_at": "2026-04-28T13:04:10Z",
-      "views": 42510,
+      "views": 42535,
       "likes": 1311,
       "comments": 301,
       "url": "https://youtube.com/watch?v=MApuCmrfYSs"
@@ -640,7 +649,7 @@
       "id": "hMbte9tkdhs",
       "title": "CarX Street - Private Rooms Review (OST: Rompasso - Angetenar).",
       "published_at": "2024-04-01T14:59:01Z",
-      "views": 41903,
+      "views": 41906,
       "likes": 1388,
       "comments": 333,
       "url": "https://youtube.com/watch?v=hMbte9tkdhs"
@@ -649,10 +658,19 @@
       "id": "fPfxzoDdAMo",
       "title": "CarX Street Mobile - Official 1.19.1 Update Trailer",
       "published_at": "2026-05-28T07:20:43Z",
-      "views": 41590,
+      "views": 41594,
       "likes": 1210,
       "comments": 363,
       "url": "https://youtube.com/watch?v=fPfxzoDdAMo"
+    },
+    {
+      "id": "2LrljvymWb4",
+      "title": "CarX Drift Racing Online: New Trailer",
+      "published_at": "2025-02-25T13:10:20Z",
+      "views": 41181,
+      "likes": 1137,
+      "comments": 161,
+      "url": "https://youtube.com/watch?v=2LrljvymWb4"
     },
     {
       "id": "Q5bW4KgOdJ0",
@@ -664,19 +682,10 @@
       "url": "https://youtube.com/watch?v=Q5bW4KgOdJ0"
     },
     {
-      "id": "2LrljvymWb4",
-      "title": "CarX Drift Racing Online: New Trailer",
-      "published_at": "2025-02-25T13:10:20Z",
-      "views": 41145,
-      "likes": 1137,
-      "comments": 161,
-      "url": "https://youtube.com/watch?v=2LrljvymWb4"
-    },
-    {
       "id": "BZquMnYW6QA",
       "title": "CarX Street - Sony PlayStation Release Date Announcement Trailer",
       "published_at": "2025-07-21T15:19:13Z",
-      "views": 41060,
+      "views": 41061,
       "likes": 2255,
       "comments": 391,
       "url": "https://youtube.com/watch?v=BZquMnYW6QA"
@@ -694,7 +703,7 @@
       "id": "QE0Afmn2A5o",
       "title": "CarX Street - Official Gymkhana Update Trailer",
       "published_at": "2025-10-01T07:36:53Z",
-      "views": 40692,
+      "views": 40695,
       "likes": 1281,
       "comments": 225,
       "url": "https://youtube.com/watch?v=QE0Afmn2A5o"
@@ -703,7 +712,7 @@
       "id": "sG7jM9D2Gx8",
       "title": "CarX Drift Racing 2: Official 1.28.0 Update Trailer",
       "published_at": "2023-10-10T14:29:01Z",
-      "views": 40359,
+      "views": 40361,
       "likes": 968,
       "comments": 116,
       "url": "https://youtube.com/watch?v=sG7jM9D2Gx8"
@@ -712,7 +721,7 @@
       "id": "I1S8cFymnsE",
       "title": "Welcome to Pacific Hills",
       "published_at": "2025-09-03T15:58:38Z",
-      "views": 39462,
+      "views": 39465,
       "likes": 2384,
       "comments": 103,
       "url": "https://youtube.com/watch?v=I1S8cFymnsE"
@@ -721,7 +730,7 @@
       "id": "bQm8-1YK2Gs",
       "title": "CarX Drift Racing 2: Multiplayer Time Attack Trailer",
       "published_at": "2023-09-18T08:12:13Z",
-      "views": 37463,
+      "views": 37465,
       "likes": 1998,
       "comments": 131,
       "url": "https://youtube.com/watch?v=bQm8-1YK2Gs"
@@ -730,7 +739,7 @@
       "id": "E8hOXUncNTI",
       "title": "CarX Street - Official Ghost Road Update Trailer",
       "published_at": "2025-10-30T16:03:08Z",
-      "views": 37375,
+      "views": 37377,
       "likes": 693,
       "comments": 209,
       "url": "https://youtube.com/watch?v=E8hOXUncNTI"
@@ -739,7 +748,7 @@
       "id": "cFOs10VSRQc",
       "title": "CarX Drift Racing 3 - Official 1.17.0 Update Trailer",
       "published_at": "2026-09-23T13:28:59Z",
-      "views": 37264,
+      "views": 37279,
       "likes": 393,
       "comments": 95,
       "url": "https://youtube.com/watch?v=cFOs10VSRQc"
@@ -748,8 +757,8 @@
       "id": "BcaydtRcHeo",
       "title": "CarX Drift Racing Online 2 VS CarX Drift Racing Online - Chaser Run №2",
       "published_at": "2026-05-07T13:46:21Z",
-      "views": 36962,
-      "likes": 685,
+      "views": 37023,
+      "likes": 686,
       "comments": 28,
       "url": "https://youtube.com/watch?v=BcaydtRcHeo"
     },
@@ -775,7 +784,7 @@
       "id": "0B3c0_NPzG8",
       "title": "CarX Street - Official Mac Trailer",
       "published_at": "2026-01-23T14:14:09Z",
-      "views": 34584,
+      "views": 34594,
       "likes": 1027,
       "comments": 227,
       "url": "https://youtube.com/watch?v=0B3c0_NPzG8"
@@ -793,8 +802,8 @@
       "id": "4Y678TA1TQ4",
       "title": "CarX Drift Racing Online 2 VS CarX Drift Racing Online",
       "published_at": "2026-04-30T12:07:55Z",
-      "views": 34314,
-      "likes": 740,
+      "views": 34428,
+      "likes": 742,
       "comments": 41,
       "url": "https://youtube.com/watch?v=4Y678TA1TQ4"
     },
@@ -808,6 +817,15 @@
       "url": "https://youtube.com/watch?v=NDbqDa4ZIVQ"
     },
     {
+      "id": "tD6oXaezHds",
+      "title": "True rally experience!",
+      "published_at": "2024-07-08T11:53:11Z",
+      "views": 34015,
+      "likes": 1407,
+      "comments": 61,
+      "url": "https://youtube.com/watch?v=tD6oXaezHds"
+    },
+    {
       "id": "P0gV5m_h0k8",
       "title": "Happy New Year From CarX Technologies team and giveaway announcement!",
       "published_at": "2024-12-28T15:10:58Z",
@@ -817,19 +835,10 @@
       "url": "https://youtube.com/watch?v=P0gV5m_h0k8"
     },
     {
-      "id": "tD6oXaezHds",
-      "title": "True rally experience!",
-      "published_at": "2024-07-08T11:53:11Z",
-      "views": 33986,
-      "likes": 1406,
-      "comments": 61,
-      "url": "https://youtube.com/watch?v=tD6oXaezHds"
-    },
-    {
       "id": "PoNs5DBl2cI",
       "title": "CarX Street Mobile - Official 1.24.0 Halloween Update Trailer",
       "published_at": "2026-10-30T13:34:11Z",
-      "views": 32470,
+      "views": 32534,
       "likes": 583,
       "comments": 143,
       "url": "https://youtube.com/watch?v=PoNs5DBl2cI"
@@ -838,10 +847,19 @@
       "id": "jSUYU4hOET4",
       "title": "New CarX Drift Racing 3 update is here!",
       "published_at": "2026-09-23T15:49:00Z",
-      "views": 32229,
+      "views": 32251,
       "likes": 510,
       "comments": 32,
       "url": "https://youtube.com/watch?v=jSUYU4hOET4"
+    },
+    {
+      "id": "pH6tnTz6gkk",
+      "title": "CarX Drift Racing 3: Ebisu fun",
+      "published_at": "2025-01-17T15:24:05Z",
+      "views": 32112,
+      "likes": 2121,
+      "comments": 98,
+      "url": "https://youtube.com/watch?v=pH6tnTz6gkk"
     },
     {
       "id": "Wh6dDCmNH9k",
@@ -853,15 +871,6 @@
       "url": "https://youtube.com/watch?v=Wh6dDCmNH9k"
     },
     {
-      "id": "pH6tnTz6gkk",
-      "title": "CarX Drift Racing 3: Ebisu fun",
-      "published_at": "2025-01-17T15:24:05Z",
-      "views": 32028,
-      "likes": 2119,
-      "comments": 98,
-      "url": "https://youtube.com/watch?v=pH6tnTz6gkk"
-    },
-    {
       "id": "O0yHQ9Z7oOE",
       "title": "CarX Technologies: Tokyo Game Show 2025",
       "published_at": "2025-09-22T15:22:43Z",
@@ -871,28 +880,28 @@
       "url": "https://youtube.com/watch?v=O0yHQ9Z7oOE"
     },
     {
+      "id": "QgSVRS9PJqo",
+      "title": "CarX Street Mobile - Official 1.20.0 Update Trailer",
+      "published_at": "2026-07-06T13:05:14Z",
+      "views": 31576,
+      "likes": 816,
+      "comments": 360,
+      "url": "https://youtube.com/watch?v=QgSVRS9PJqo"
+    },
+    {
       "id": "XyWZ7U1_JCo",
       "title": "Customize and upgrade!",
       "published_at": "2025-09-08T06:42:24Z",
-      "views": 31555,
+      "views": 31558,
       "likes": 1160,
       "comments": 63,
       "url": "https://youtube.com/watch?v=XyWZ7U1_JCo"
     },
     {
-      "id": "QgSVRS9PJqo",
-      "title": "CarX Street Mobile - Official 1.20.0 Update Trailer",
-      "published_at": "2026-07-06T13:05:14Z",
-      "views": 31542,
-      "likes": 814,
-      "comments": 360,
-      "url": "https://youtube.com/watch?v=QgSVRS9PJqo"
-    },
-    {
       "id": "ZBys9zC8a-Q",
       "title": "CarX Street - Sony PlayStation Launch Trailer",
       "published_at": "2025-07-24T10:08:48Z",
-      "views": 31211,
+      "views": 31214,
       "likes": 764,
       "comments": 171,
       "url": "https://youtube.com/watch?v=ZBys9zC8a-Q"
@@ -901,7 +910,7 @@
       "id": "NkdAEEoFqHY",
       "title": "CarX Street Showdown Update is available!",
       "published_at": "2025-12-25T07:15:53Z",
-      "views": 31086,
+      "views": 31091,
       "likes": 2037,
       "comments": 156,
       "url": "https://youtube.com/watch?v=NkdAEEoFqHY"
@@ -910,7 +919,7 @@
       "id": "Z83b4ssI520",
       "title": "CarX Street - Official Halloween 1.7.0 Update Trailer",
       "published_at": "2024-11-01T12:50:12Z",
-      "views": 30457,
+      "views": 30459,
       "likes": 1259,
       "comments": 246,
       "url": "https://youtube.com/watch?v=Z83b4ssI520"
@@ -919,7 +928,7 @@
       "id": "Sby_ojxAlJo",
       "title": "CarX Drift Racing 3: New Official Trailer",
       "published_at": "2025-10-17T11:16:23Z",
-      "views": 30243,
+      "views": 30259,
       "likes": 641,
       "comments": 109,
       "url": "https://youtube.com/watch?v=Sby_ojxAlJo"
@@ -928,7 +937,7 @@
       "id": "EzGPKnKIGIk",
       "title": "CarX Highway Racing - Announcement Trailer - Nintendo Switch",
       "published_at": "2024-03-11T15:00:30Z",
-      "views": 29469,
+      "views": 29487,
       "likes": 624,
       "comments": 98,
       "url": "https://youtube.com/watch?v=EzGPKnKIGIk"
@@ -946,8 +955,8 @@
       "id": "B4jtOLh3MeA",
       "title": "Get ready to drift!",
       "published_at": "2025-07-31T06:49:45Z",
-      "views": 28661,
-      "likes": 968,
+      "views": 28684,
+      "likes": 969,
       "comments": 48,
       "url": "https://youtube.com/watch?v=B4jtOLh3MeA"
     },
@@ -964,7 +973,7 @@
       "id": "rN-ZwSo5yGc",
       "title": "CarX Street - Xbox Pre-Order Announcement",
       "published_at": "2025-05-23T13:29:07Z",
-      "views": 28505,
+      "views": 28506,
       "likes": 1102,
       "comments": 280,
       "url": "https://youtube.com/watch?v=rN-ZwSo5yGc"
@@ -982,8 +991,8 @@
       "id": "9-4lB1rs8Ls",
       "title": "CarX Street Mobile - Official Snowfest Update Trailer",
       "published_at": "2025-12-25T15:12:01Z",
-      "views": 27455,
-      "likes": 846,
+      "views": 27479,
+      "likes": 847,
       "comments": 199,
       "url": "https://youtube.com/watch?v=9-4lB1rs8Ls"
     },
@@ -1000,7 +1009,7 @@
       "id": "EvDNHfqD3Vk",
       "title": "CarX Drift Racing Cup",
       "published_at": "2018-02-13T20:35:14Z",
-      "views": 26914,
+      "views": 26915,
       "likes": 479,
       "comments": 41,
       "url": "https://youtube.com/watch?v=EvDNHfqD3Vk"
@@ -1009,7 +1018,7 @@
       "id": "5YiKfb2N5Kk",
       "title": "CarX Street: Обновление Redline Shift с разработчиками",
       "published_at": "2026-09-05T04:41:31Z",
-      "views": 26815,
+      "views": 26819,
       "likes": 204,
       "comments": 24,
       "url": "https://youtube.com/watch?v=5YiKfb2N5Kk"
@@ -1018,7 +1027,7 @@
       "id": "5YiKfb2N5Kk",
       "title": "CarX Street: Обновление Redline Shift с разработчиками",
       "published_at": "2026-09-05T04:41:31Z",
-      "views": 26815,
+      "views": 26819,
       "likes": 204,
       "comments": 24,
       "url": "https://youtube.com/watch?v=5YiKfb2N5Kk"
@@ -1027,8 +1036,8 @@
       "id": "jUb888cSbxc",
       "title": "CarX Drift Racing Online 2 - South Port Official Trailer",
       "published_at": "2026-09-01T15:06:45Z",
-      "views": 26700,
-      "likes": 477,
+      "views": 26702,
+      "likes": 478,
       "comments": 71,
       "url": "https://youtube.com/watch?v=jUb888cSbxc"
     },
@@ -1036,7 +1045,7 @@
       "id": "igMJEKWrevk",
       "title": "CarX Street - Sunset Speedway DLC Trailer",
       "published_at": "2026-06-22T15:11:52Z",
-      "views": 26658,
+      "views": 26660,
       "likes": 806,
       "comments": 210,
       "url": "https://youtube.com/watch?v=igMJEKWrevk"
@@ -1045,8 +1054,8 @@
       "id": "cYEM7Oc_N0g",
       "title": "CarX Drift Racing 2: Curse of the Springstone Event",
       "published_at": "2025-11-01T13:40:45Z",
-      "views": 26518,
-      "likes": 1182,
+      "views": 26519,
+      "likes": 1183,
       "comments": 51,
       "url": "https://youtube.com/watch?v=cYEM7Oc_N0g"
     },
@@ -1072,7 +1081,7 @@
       "id": "BVlrrLYpR-0",
       "title": "CarX Drift Racing Online 2: Wishlist now!",
       "published_at": "2025-10-31T11:00:57Z",
-      "views": 25784,
+      "views": 25785,
       "likes": 2324,
       "comments": 90,
       "url": "https://youtube.com/watch?v=BVlrrLYpR-0"
@@ -1081,7 +1090,7 @@
       "id": "PrT-Zd0FIlY",
       "title": "CarX Street Mobile - 1.18.0 Update Trailer",
       "published_at": "2026-04-08T12:49:06Z",
-      "views": 24628,
+      "views": 24629,
       "likes": 892,
       "comments": 301,
       "url": "https://youtube.com/watch?v=PrT-Zd0FIlY"
@@ -1108,7 +1117,7 @@
       "id": "RDmhgeeSGvM",
       "title": "CarX Drift Racing 2 \"Happy 2021\" Event Trailer",
       "published_at": "2020-12-24T16:09:16Z",
-      "views": 24041,
+      "views": 24042,
       "likes": 644,
       "comments": 63,
       "url": "https://youtube.com/watch?v=RDmhgeeSGvM"
@@ -1123,6 +1132,15 @@
       "url": "https://youtube.com/watch?v=arj9am-QRec"
     },
     {
+      "id": "ZcdPaZDdYlM",
+      "title": "CarX Drift Racing Online 2: Kami Road Run",
+      "published_at": "2025-11-05T13:56:54Z",
+      "views": 23304,
+      "likes": 1895,
+      "comments": 61,
+      "url": "https://youtube.com/watch?v=ZcdPaZDdYlM"
+    },
+    {
       "id": "WZUm1fzJNoc",
       "title": "CarX Drift Racing 3: Kami Road",
       "published_at": "2024-08-13T13:11:50Z",
@@ -1135,7 +1153,7 @@
       "id": "UbWeXp2Bzh8",
       "title": "Play with your friends, no matter the platform!",
       "published_at": "2025-09-09T10:20:37Z",
-      "views": 22085,
+      "views": 22086,
       "likes": 1307,
       "comments": 103,
       "url": "https://youtube.com/watch?v=UbWeXp2Bzh8"
@@ -1144,8 +1162,8 @@
       "id": "ZfWa-5Dc7WA",
       "title": "CarX Street Wangan Highway Network: From Concept to Release",
       "published_at": "2026-07-23T15:00:06Z",
-      "views": 21973,
-      "likes": 1140,
+      "views": 21985,
+      "likes": 1141,
       "comments": 325,
       "url": "https://youtube.com/watch?v=ZfWa-5Dc7WA"
     },
@@ -1171,8 +1189,8 @@
       "id": "dXQai--aTiQ",
       "title": "CarX Street Mobile - Final Charge Update Trailer",
       "published_at": "2026-02-18T14:07:21Z",
-      "views": 21536,
-      "likes": 785,
+      "views": 21540,
+      "likes": 786,
       "comments": 265,
       "url": "https://youtube.com/watch?v=dXQai--aTiQ"
     },
@@ -1180,8 +1198,8 @@
       "id": "eaz004MHA0s",
       "title": "CarX Drift Racing Online 2 – Gunma Cycle Sport Center Circuit Official Trailer",
       "published_at": "2026-07-24T11:12:41Z",
-      "views": 21334,
-      "likes": 1001,
+      "views": 21345,
+      "likes": 1002,
       "comments": 128,
       "url": "https://youtube.com/watch?v=eaz004MHA0s"
     },
@@ -1189,7 +1207,7 @@
       "id": "Pypaq7uwJU0",
       "title": "CarX Drift Racing 3: 1.17.0 Developer Stream",
       "published_at": "2026-09-30T03:03:37Z",
-      "views": 20994,
+      "views": 20997,
       "likes": 174,
       "comments": 36,
       "url": "https://youtube.com/watch?v=Pypaq7uwJU0"
@@ -1207,7 +1225,7 @@
       "id": "n73QdAgYrBE",
       "title": "CarX Highway Racing - Gameplay Trailer - Nintendo Switch",
       "published_at": "2024-03-14T15:59:18Z",
-      "views": 20729,
+      "views": 20732,
       "likes": 770,
       "comments": 63,
       "url": "https://youtube.com/watch?v=n73QdAgYrBE"
@@ -1216,7 +1234,7 @@
       "id": "MMsHKlZhLYA",
       "title": "CarX Drift Racing Online 2 | 0.20.0 Official Trailer",
       "published_at": "2026-08-20T15:18:41Z",
-      "views": 20672,
+      "views": 20692,
       "likes": 593,
       "comments": 126,
       "url": "https://youtube.com/watch?v=MMsHKlZhLYA"
@@ -1234,16 +1252,7 @@
       "id": "oDzSCcowo0g",
       "title": "CarX Drift Racing 2: Introducing BoatRace 7 Sayaka Special",
       "published_at": "2026-08-11T08:02:28Z",
-      "views": 20232,
-      "likes": 202,
-      "comments": 38,
-      "url": "https://youtube.com/watch?v=oDzSCcowo0g"
-    },
-    {
-      "id": "oDzSCcowo0g",
-      "title": "CarX Drift Racing 2: Introducing BoatRace 7 Sayaka Special",
-      "published_at": "2026-08-11T08:02:28Z",
-      "views": 20232,
+      "views": 20241,
       "likes": 202,
       "comments": 38,
       "url": "https://youtube.com/watch?v=oDzSCcowo0g"
@@ -1252,7 +1261,7 @@
       "id": "6nfYd7xGZ0c",
       "title": "CarX Store: Store Coin Update",
       "published_at": "2024-10-04T10:36:33Z",
-      "views": 20173,
+      "views": 20175,
       "likes": 1208,
       "comments": 69,
       "url": "https://youtube.com/watch?v=6nfYd7xGZ0c"
@@ -1261,7 +1270,7 @@
       "id": "t4HigWPAUUU",
       "title": "CarX Drift Racing 3 - 1.3.0 Update",
       "published_at": "2025-06-03T15:48:06Z",
-      "views": 19582,
+      "views": 19584,
       "likes": 570,
       "comments": 164,
       "url": "https://youtube.com/watch?v=t4HigWPAUUU"
@@ -1270,7 +1279,7 @@
       "id": "MUJD-SkG214",
       "title": "Get ready to race!",
       "published_at": "2025-09-02T07:14:36Z",
-      "views": 19192,
+      "views": 19193,
       "likes": 847,
       "comments": 60,
       "url": "https://youtube.com/watch?v=MUJD-SkG214"
@@ -1279,10 +1288,19 @@
       "id": "hDNc7ha_i8g",
       "title": "Drag Races are here now!",
       "published_at": "2026-09-10T11:38:54Z",
-      "views": 19079,
-      "likes": 950,
-      "comments": 60,
+      "views": 19131,
+      "likes": 953,
+      "comments": 61,
       "url": "https://youtube.com/watch?v=hDNc7ha_i8g"
+    },
+    {
+      "id": "QrHTYGovqvc",
+      "title": "CarX Drift Racing 3 - Halloween 1.18.0 Update",
+      "published_at": "2026-10-23T12:31:49Z",
+      "views": 18996,
+      "likes": 289,
+      "comments": 69,
+      "url": "https://youtube.com/watch?v=QrHTYGovqvc"
     },
     {
       "id": "5bG_ee0uGk4",
@@ -1294,19 +1312,10 @@
       "url": "https://youtube.com/watch?v=5bG_ee0uGk4"
     },
     {
-      "id": "QrHTYGovqvc",
-      "title": "CarX Drift Racing 3 - Halloween 1.18.0 Update",
-      "published_at": "2026-10-23T12:31:49Z",
-      "views": 18982,
-      "likes": 289,
-      "comments": 69,
-      "url": "https://youtube.com/watch?v=QrHTYGovqvc"
-    },
-    {
       "id": "vUWCof0I7mM",
       "title": "Kami Road is the place you go, when she needs to talk",
       "published_at": "2026-03-02T07:59:59Z",
-      "views": 18827,
+      "views": 18828,
       "likes": 1065,
       "comments": 49,
       "url": "https://youtube.com/watch?v=vUWCof0I7mM"
@@ -1315,7 +1324,7 @@
       "id": "2TBrF5VbTX8",
       "title": "CarX Drift Racing Online 2 Livery Editor: The New Experience",
       "published_at": "2026-10-21T14:15:08Z",
-      "views": 18660,
+      "views": 18692,
       "likes": 315,
       "comments": 94,
       "url": "https://youtube.com/watch?v=2TBrF5VbTX8"
@@ -1324,7 +1333,7 @@
       "id": "bWU1BDnN5Fw",
       "title": "CarX Street: Crossplay is available!",
       "published_at": "2025-07-25T06:17:06Z",
-      "views": 18605,
+      "views": 18608,
       "likes": 1050,
       "comments": 88,
       "url": "https://youtube.com/watch?v=bWU1BDnN5Fw"
@@ -1333,7 +1342,7 @@
       "id": "xM2Zxc7td80",
       "title": "CarX Drift Racing 3: 1.8.0 Update",
       "published_at": "2025-12-22T15:01:19Z",
-      "views": 18522,
+      "views": 18525,
       "likes": 470,
       "comments": 98,
       "url": "https://youtube.com/watch?v=xM2Zxc7td80"
@@ -1342,7 +1351,7 @@
       "id": "ZaZLQaQsm3g",
       "title": "CarX Street - Official Xbox Launch Trailer",
       "published_at": "2025-06-18T07:45:25Z",
-      "views": 18290,
+      "views": 18292,
       "likes": 675,
       "comments": 177,
       "url": "https://youtube.com/watch?v=ZaZLQaQsm3g"
@@ -1351,7 +1360,7 @@
       "id": "at-89nEZ8R4",
       "title": "Welcome to Sunset City! #carxstreet",
       "published_at": "2025-05-15T10:41:59Z",
-      "views": 17723,
+      "views": 17725,
       "likes": 1315,
       "comments": 72,
       "url": "https://youtube.com/watch?v=at-89nEZ8R4"
@@ -1360,8 +1369,8 @@
       "id": "5dy4lHaLFXo",
       "title": "Rule the street now!",
       "published_at": "2025-09-01T09:37:28Z",
-      "views": 17544,
-      "likes": 924,
+      "views": 17567,
+      "likes": 927,
       "comments": 89,
       "url": "https://youtube.com/watch?v=5dy4lHaLFXo"
     },
@@ -1396,7 +1405,7 @@
       "id": "x-NdSSaxcjI",
       "title": "Unofficial CarX Street video - made by BINCO from ExE DSC Community",
       "published_at": "2025-07-01T15:50:36Z",
-      "views": 16628,
+      "views": 16631,
       "likes": 783,
       "comments": 120,
       "url": "https://youtube.com/watch?v=x-NdSSaxcjI"
@@ -1405,7 +1414,7 @@
       "id": "Q-9kIR5ErbU",
       "title": "CarX Street PC - Teaser for 1.12.0 Update",
       "published_at": "2026-04-15T13:42:22Z",
-      "views": 16362,
+      "views": 16366,
       "likes": 879,
       "comments": 101,
       "url": "https://youtube.com/watch?v=Q-9kIR5ErbU"
@@ -1414,7 +1423,7 @@
       "id": "Iv5bO3OeQlM",
       "title": "Car Drift Racing 3 new update is live!",
       "published_at": "2026-01-30T14:12:41Z",
-      "views": 16354,
+      "views": 16357,
       "likes": 973,
       "comments": 48,
       "url": "https://youtube.com/watch?v=Iv5bO3OeQlM"
@@ -1423,7 +1432,7 @@
       "id": "wd260IgLSFE",
       "title": "CarX Street: Meet the Kanjo Spirit Club",
       "published_at": "2025-07-23T10:41:33Z",
-      "views": 16139,
+      "views": 16140,
       "likes": 766,
       "comments": 38,
       "url": "https://youtube.com/watch?v=wd260IgLSFE"
@@ -1432,7 +1441,7 @@
       "id": "qknOC8Of_qA",
       "title": "CarX Street - Teaser for 1.12.0 Update",
       "published_at": "2026-04-15T12:52:25Z",
-      "views": 16092,
+      "views": 16097,
       "likes": 879,
       "comments": 268,
       "url": "https://youtube.com/watch?v=qknOC8Of_qA"
@@ -1441,7 +1450,7 @@
       "id": "-6QzUv4LdFY",
       "title": "CarX Drift Racing 2: Matsuri Drift Event",
       "published_at": "2023-11-16T16:00:14Z",
-      "views": 15894,
+      "views": 15898,
       "likes": 639,
       "comments": 25,
       "url": "https://youtube.com/watch?v=-6QzUv4LdFY"
@@ -1450,7 +1459,7 @@
       "id": "xLvtnhfWt4s",
       "title": "CarX Drift Racing Online 2 VS CarX Drift Racing Online - Chaser Run",
       "published_at": "2026-05-06T10:51:45Z",
-      "views": 15827,
+      "views": 15838,
       "likes": 421,
       "comments": 16,
       "url": "https://youtube.com/watch?v=xLvtnhfWt4s"
@@ -1477,7 +1486,7 @@
       "id": "0unCUNDCkX4",
       "title": "CarX Drift Racing 2: Latest addition to fleet!",
       "published_at": "2026-03-30T07:18:34Z",
-      "views": 15672,
+      "views": 15674,
       "likes": 784,
       "comments": 34,
       "url": "https://youtube.com/watch?v=0unCUNDCkX4"
@@ -1486,7 +1495,7 @@
       "id": "Wo0_cKuQRCE",
       "title": "CarX Drift Racing Online 2 | 0.20.0 Official Trailer #carxtechnologies #carx #carxdriftracing",
       "published_at": "2026-08-21T13:33:32Z",
-      "views": 15399,
+      "views": 15405,
       "likes": 704,
       "comments": 41,
       "url": "https://youtube.com/watch?v=Wo0_cKuQRCE"
@@ -1504,7 +1513,7 @@
       "id": "vnZJEPwh9mw",
       "title": "CarX Street: Xbox 50% Off Sale",
       "published_at": "2026-02-20T10:18:49Z",
-      "views": 15321,
+      "views": 15325,
       "likes": 243,
       "comments": 61,
       "url": "https://youtube.com/watch?v=vnZJEPwh9mw"
@@ -1513,7 +1522,7 @@
       "id": "dqFKFxsWRqE",
       "title": "CarX Drift Racing Online 2 VS CarX Drift Racing Online №2",
       "published_at": "2026-05-02T16:22:10Z",
-      "views": 15270,
+      "views": 15279,
       "likes": 590,
       "comments": 26,
       "url": "https://youtube.com/watch?v=dqFKFxsWRqE"
@@ -1522,7 +1531,7 @@
       "id": "V1MSbIQVarA",
       "title": "CarX Drift Racing 2 - Trailer 2",
       "published_at": "2020-01-15T14:10:45Z",
-      "views": 15222,
+      "views": 15223,
       "likes": 372,
       "comments": 0,
       "url": "https://youtube.com/watch?v=V1MSbIQVarA"
@@ -1540,7 +1549,7 @@
       "id": "QaPDHJf1qzc",
       "title": "CarX Drift Racing 3: Fuji Speedway",
       "published_at": "2025-05-21T13:55:09Z",
-      "views": 15097,
+      "views": 15098,
       "likes": 583,
       "comments": 134,
       "url": "https://youtube.com/watch?v=QaPDHJf1qzc"
@@ -1549,7 +1558,7 @@
       "id": "JglisydEO1U",
       "title": "CarX Drift Racing Online 2 is here!",
       "published_at": "2026-05-18T06:52:07Z",
-      "views": 15029,
+      "views": 15033,
       "likes": 862,
       "comments": 48,
       "url": "https://youtube.com/watch?v=JglisydEO1U"
@@ -1567,28 +1576,28 @@
       "id": "SP4OCeL7Msg",
       "title": "CarX Drift Racing 2 - update 1.4.0",
       "published_at": "2019-06-06T15:57:22Z",
-      "views": 14775,
+      "views": 14777,
       "likes": 288,
       "comments": 25,
       "url": "https://youtube.com/watch?v=SP4OCeL7Msg"
     },
     {
-      "id": "TwZnUD-IJWo",
-      "title": "Happy New Year from CarX Technologies!",
-      "published_at": "2023-12-29T14:30:02Z",
-      "views": 14703,
-      "likes": 1241,
-      "comments": 257,
-      "url": "https://youtube.com/watch?v=TwZnUD-IJWo"
-    },
-    {
       "id": "epAepgcYuWA",
       "title": "Introducing the Nishimo LRL35 in CarX Drift Racing Online 2",
       "published_at": "2026-04-27T13:57:19Z",
-      "views": 14683,
-      "likes": 1043,
+      "views": 14718,
+      "likes": 1045,
       "comments": 21,
       "url": "https://youtube.com/watch?v=epAepgcYuWA"
+    },
+    {
+      "id": "TwZnUD-IJWo",
+      "title": "Happy New Year from CarX Technologies!",
+      "published_at": "2023-12-29T14:30:02Z",
+      "views": 14704,
+      "likes": 1241,
+      "comments": 257,
+      "url": "https://youtube.com/watch?v=TwZnUD-IJWo"
     },
     {
       "id": "g96HEiM5_mw",
@@ -1609,6 +1618,15 @@
       "url": "https://youtube.com/watch?v=naUixUgc2jc"
     },
     {
+      "id": "83DsNdlI4ME",
+      "title": "👀 What's next for the CarX Street update?",
+      "published_at": "2026-12-07T14:20:44Z",
+      "views": 14299,
+      "likes": 1123,
+      "comments": 216,
+      "url": "https://youtube.com/watch?v=83DsNdlI4ME"
+    },
+    {
       "id": "u4hfHLcLlvQ",
       "title": "CarX Street is now live on Xbox!",
       "published_at": "2025-06-18T14:21:05Z",
@@ -1621,8 +1639,8 @@
       "id": "nqXxIBTNnbM",
       "title": "CarX Drift Racing Online 2 first ever content update in Early Access is here!",
       "published_at": "2026-07-02T07:08:59Z",
-      "views": 13947,
-      "likes": 758,
+      "views": 13991,
+      "likes": 759,
       "comments": 36,
       "url": "https://youtube.com/watch?v=nqXxIBTNnbM"
     },
@@ -1657,7 +1675,7 @@
       "id": "Jawc8PqIneo",
       "title": "CarX Street: Meet the Wild Juniors Club",
       "published_at": "2025-07-21T20:04:03Z",
-      "views": 13722,
+      "views": 13724,
       "likes": 764,
       "comments": 51,
       "url": "https://youtube.com/watch?v=Jawc8PqIneo"
@@ -1666,9 +1684,9 @@
       "id": "cv6he40d_LM",
       "title": "CarX Street: Black Friday Deals",
       "published_at": "2025-11-21T08:03:46Z",
-      "views": 13684,
+      "views": 13685,
       "likes": 376,
-      "comments": 99,
+      "comments": 98,
       "url": "https://youtube.com/watch?v=cv6he40d_LM"
     },
     {
@@ -1684,7 +1702,7 @@
       "id": "IB2jkjFvg04",
       "title": "CarX Drift Racing 3: Official 1.13.0 Update Trailer",
       "published_at": "2026-05-27T11:52:33Z",
-      "views": 13452,
+      "views": 13460,
       "likes": 335,
       "comments": 99,
       "url": "https://youtube.com/watch?v=IB2jkjFvg04"
@@ -1693,7 +1711,7 @@
       "id": "Z9Ta1M62tnw",
       "title": "CarX Store Update: Promo code update",
       "published_at": "2024-11-13T12:19:50Z",
-      "views": 13407,
+      "views": 13415,
       "likes": 169,
       "comments": 29,
       "url": "https://youtube.com/watch?v=Z9Ta1M62tnw"
@@ -1702,7 +1720,7 @@
       "id": "N-Dh2h_9B7U",
       "title": "CarX Drift Racing Online 2 Early Access Launch countdown: 3 Days!",
       "published_at": "2026-05-04T13:42:10Z",
-      "views": 13398,
+      "views": 13399,
       "likes": 557,
       "comments": 34,
       "url": "https://youtube.com/watch?v=N-Dh2h_9B7U"
@@ -1720,7 +1738,7 @@
       "id": "ntsq28xG5vk",
       "title": "CarX Drift Racing 2: 1.37.0 Update",
       "published_at": "2025-03-19T11:54:06Z",
-      "views": 13333,
+      "views": 13335,
       "likes": 947,
       "comments": 49,
       "url": "https://youtube.com/watch?v=ntsq28xG5vk"
@@ -1738,7 +1756,7 @@
       "id": "GrFwWD_ETEs",
       "title": "CarX Drift Racing 3: Nishimo SI4",
       "published_at": "2025-04-11T12:50:04Z",
-      "views": 13179,
+      "views": 13182,
       "likes": 535,
       "comments": 34,
       "url": "https://youtube.com/watch?v=GrFwWD_ETEs"
@@ -1747,10 +1765,19 @@
       "id": "iA_0P_5ZMlw",
       "title": "CarX Drift Racing 3: Mercury S23 @driftingsayakatube7290 Special",
       "published_at": "2026-01-12T10:47:49Z",
-      "views": 13159,
+      "views": 13160,
       "likes": 659,
       "comments": 49,
       "url": "https://youtube.com/watch?v=iA_0P_5ZMlw"
+    },
+    {
+      "id": "hhf5HCm_8pw",
+      "title": "CarX Rally - Weather Conditions Showcase",
+      "published_at": "2026-12-02T20:30:08Z",
+      "views": 13150,
+      "likes": 293,
+      "comments": 37,
+      "url": "https://youtube.com/watch?v=hhf5HCm_8pw"
     },
     {
       "id": "QNEKjPOQqUs",
@@ -1774,16 +1801,25 @@
       "id": "LOViOKso6Gk",
       "title": "CarX Drift Racing 3: 1.10.0 Update",
       "published_at": "2026-02-20T12:35:11Z",
-      "views": 13106,
+      "views": 13108,
       "likes": 807,
       "comments": 42,
       "url": "https://youtube.com/watch?v=LOViOKso6Gk"
     },
     {
+      "id": "OQI7ZfXtvTY",
+      "title": "Choose your engine!",
+      "published_at": "2025-08-29T15:53:22Z",
+      "views": 13099,
+      "likes": 677,
+      "comments": 37,
+      "url": "https://youtube.com/watch?v=OQI7ZfXtvTY"
+    },
+    {
       "id": "J8_Pe1--aCg",
       "title": "CarX Drift Racing 3: Official 1.4.5 Update Trailer",
       "published_at": "2025-08-07T12:51:17Z",
-      "views": 13095,
+      "views": 13096,
       "likes": 376,
       "comments": 68,
       "url": "https://youtube.com/watch?v=J8_Pe1--aCg"
@@ -1792,7 +1828,7 @@
       "id": "9VCk0r_Zusw",
       "title": "CarX Drift Racing Online 2 is now available in Early Access on Steam!",
       "published_at": "2026-05-07T19:08:42Z",
-      "views": 13047,
+      "views": 13055,
       "likes": 658,
       "comments": 28,
       "url": "https://youtube.com/watch?v=9VCk0r_Zusw"
@@ -1801,25 +1837,16 @@
       "id": "9VCk0r_Zusw",
       "title": "CarX Drift Racing Online 2 is now available in Early Access on Steam!",
       "published_at": "2026-05-07T19:08:42Z",
-      "views": 13047,
+      "views": 13055,
       "likes": 658,
       "comments": 28,
       "url": "https://youtube.com/watch?v=9VCk0r_Zusw"
     },
     {
-      "id": "OQI7ZfXtvTY",
-      "title": "Choose your engine!",
-      "published_at": "2025-08-29T15:53:22Z",
-      "views": 13028,
-      "likes": 671,
-      "comments": 36,
-      "url": "https://youtube.com/watch?v=OQI7ZfXtvTY"
-    },
-    {
       "id": "GCq-QpHmUh0",
       "title": "CarX Drift Racing 2: Hanami Event is back!",
       "published_at": "2026-04-30T10:11:15Z",
-      "views": 12986,
+      "views": 12994,
       "likes": 521,
       "comments": 18,
       "url": "https://youtube.com/watch?v=GCq-QpHmUh0"
@@ -1828,26 +1855,17 @@
       "id": "igLX_lydsJI",
       "title": "CarX Drift Racing Online 2 is now available in Early Access!",
       "published_at": "2026-05-16T09:07:03Z",
-      "views": 12820,
+      "views": 12821,
       "likes": 599,
       "comments": 19,
       "url": "https://youtube.com/watch?v=igLX_lydsJI"
     },
     {
-      "id": "hhf5HCm_8pw",
-      "title": "CarX Rally - Weather Conditions Showcase",
-      "published_at": "2026-12-02T20:30:08Z",
-      "views": 12798,
-      "likes": 284,
-      "comments": 37,
-      "url": "https://youtube.com/watch?v=hhf5HCm_8pw"
-    },
-    {
       "id": "EFPEoDram6Y",
       "title": "CarX Drift Racing Online 2 Early Access Launch countdown: 1 Day!",
       "published_at": "2026-05-06T15:20:15Z",
-      "views": 12779,
-      "likes": 735,
+      "views": 12802,
+      "likes": 736,
       "comments": 49,
       "url": "https://youtube.com/watch?v=EFPEoDram6Y"
     },
@@ -1855,7 +1873,7 @@
       "id": "xAuSQprdzcc",
       "title": "Gymkhana action!",
       "published_at": "2026-02-16T07:39:12Z",
-      "views": 12772,
+      "views": 12773,
       "likes": 759,
       "comments": 44,
       "url": "https://youtube.com/watch?v=xAuSQprdzcc"
@@ -1870,6 +1888,15 @@
       "url": "https://youtube.com/watch?v=dyk6FdKSJjk"
     },
     {
+      "id": "2-GyeqjF4NE",
+      "title": "CarX Drift Racing Online 2 – Car Damage Demo",
+      "published_at": "2026-05-14T09:48:24Z",
+      "views": 12531,
+      "likes": 568,
+      "comments": 30,
+      "url": "https://youtube.com/watch?v=2-GyeqjF4NE"
+    },
+    {
       "id": "wZUmKncYHrY",
       "title": "What do you think of neon lights? 👀",
       "published_at": "2025-04-11T13:03:22Z",
@@ -1879,19 +1906,10 @@
       "url": "https://youtube.com/watch?v=wZUmKncYHrY"
     },
     {
-      "id": "2-GyeqjF4NE",
-      "title": "CarX Drift Racing Online 2 – Car Damage Demo",
-      "published_at": "2026-05-14T09:48:24Z",
-      "views": 12527,
-      "likes": 568,
-      "comments": 30,
-      "url": "https://youtube.com/watch?v=2-GyeqjF4NE"
-    },
-    {
       "id": "T6gHa8f5GFU",
       "title": "CarX Drift Racing Online 2 – Early Access Launch Trailer",
       "published_at": "2026-05-07T18:50:53Z",
-      "views": 12435,
+      "views": 12437,
       "likes": 401,
       "comments": 103,
       "url": "https://youtube.com/watch?v=T6gHa8f5GFU"
@@ -1909,7 +1927,7 @@
       "id": "56UQsOF-FHU",
       "title": "CarX Drift Racing 3: Official 1.9.0 Update Trailer",
       "published_at": "2026-01-30T14:12:21Z",
-      "views": 12393,
+      "views": 12395,
       "likes": 384,
       "comments": 93,
       "url": "https://youtube.com/watch?v=56UQsOF-FHU"
@@ -1918,7 +1936,7 @@
       "id": "MO4cc-_CWwY",
       "title": "CarX Drift Racing 3: Official 1.10.0 Update Trailer",
       "published_at": "2026-02-20T12:32:24Z",
-      "views": 12376,
+      "views": 12377,
       "likes": 374,
       "comments": 89,
       "url": "https://youtube.com/watch?v=MO4cc-_CWwY"
@@ -1927,7 +1945,7 @@
       "id": "fXo_HB6rGz8",
       "title": "Introducing Vankel R7D in CarX Drift Racing Online 2!",
       "published_at": "2026-09-07T11:27:05Z",
-      "views": 12305,
+      "views": 12341,
       "likes": 598,
       "comments": 38,
       "url": "https://youtube.com/watch?v=fXo_HB6rGz8"
@@ -1954,7 +1972,7 @@
       "id": "-7CHHxvrMP8",
       "title": "Happy New Year From CarX Technologies Team!",
       "published_at": "2025-12-30T13:27:11Z",
-      "views": 12161,
+      "views": 12162,
       "likes": 852,
       "comments": 264,
       "url": "https://youtube.com/watch?v=-7CHHxvrMP8"
@@ -1963,7 +1981,7 @@
       "id": "iKpaCQ1MIuc",
       "title": "Introducing Kyoto TC100 - CarX Drift Racing Online 2",
       "published_at": "2026-04-08T15:19:39Z",
-      "views": 12126,
+      "views": 12127,
       "likes": 823,
       "comments": 33,
       "url": "https://youtube.com/watch?v=iKpaCQ1MIuc"
@@ -1972,25 +1990,16 @@
       "id": "ti6cDqH8jWQ",
       "title": "Nishimo 34R Primal Drive!",
       "published_at": "2026-02-24T15:25:14Z",
-      "views": 12004,
+      "views": 12006,
       "likes": 776,
       "comments": 48,
       "url": "https://youtube.com/watch?v=ti6cDqH8jWQ"
     },
     {
-      "id": "aVlX6I1r8R8",
-      "title": "CarX Drift Racing Online 2 VS CarX Drift Racing Online №3",
-      "published_at": "2026-05-04T06:53:42Z",
-      "views": 11991,
-      "likes": 401,
-      "comments": 13,
-      "url": "https://youtube.com/watch?v=aVlX6I1r8R8"
-    },
-    {
       "id": "MSb_sHyLhto",
       "title": "CarX Drift Racing 3: Official 1.14.0 Update Trailer",
       "published_at": "2026-06-30T10:28:41Z",
-      "views": 11981,
+      "views": 11984,
       "likes": 357,
       "comments": 102,
       "url": "https://youtube.com/watch?v=MSb_sHyLhto"
@@ -1999,7 +2008,7 @@
       "id": "ikFCXDjxT3k",
       "title": "Introducing the Nishimo S18 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-22T06:55:20Z",
-      "views": 11956,
+      "views": 11960,
       "likes": 693,
       "comments": 22,
       "url": "https://youtube.com/watch?v=ikFCXDjxT3k"
@@ -2008,7 +2017,7 @@
       "id": "Gd-FVHUzdvM",
       "title": "New update for CarX Drift Racing 3!",
       "published_at": "2026-03-26T10:21:51Z",
-      "views": 11943,
+      "views": 11946,
       "likes": 794,
       "comments": 54,
       "url": "https://youtube.com/watch?v=Gd-FVHUzdvM"
@@ -2026,7 +2035,7 @@
       "id": "soFD5JBllkk",
       "title": "Introducing the Kyoto G86 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-16T09:44:19Z",
-      "views": 11847,
+      "views": 11850,
       "likes": 915,
       "comments": 20,
       "url": "https://youtube.com/watch?v=soFD5JBllkk"
@@ -2035,7 +2044,7 @@
       "id": "8ySctEvD3tQ",
       "title": "Introducing Kyoto E86 - CarX Drift Racing Online 2",
       "published_at": "2026-04-12T09:00:05Z",
-      "views": 11833,
+      "views": 11837,
       "likes": 764,
       "comments": 38,
       "url": "https://youtube.com/watch?v=8ySctEvD3tQ"
@@ -2044,7 +2053,7 @@
       "id": "VztKb_ZNnjQ",
       "title": "CarX Drift Racing 3: 1.7.0 Update",
       "published_at": "2025-11-24T15:35:50Z",
-      "views": 11829,
+      "views": 11830,
       "likes": 290,
       "comments": 88,
       "url": "https://youtube.com/watch?v=VztKb_ZNnjQ"
@@ -2053,7 +2062,7 @@
       "id": "p1NqfjlZbfc",
       "title": "CarX Drift Racing 3: 1.6.0 Update Trailer",
       "published_at": "2025-10-22T09:36:10Z",
-      "views": 11819,
+      "views": 11821,
       "likes": 371,
       "comments": 112,
       "url": "https://youtube.com/watch?v=p1NqfjlZbfc"
@@ -2080,7 +2089,7 @@
       "id": "-3TxLqXCCiU",
       "title": "Introducing BNM B46 Urban Spirit",
       "published_at": "2026-04-01T10:45:32Z",
-      "views": 11732,
+      "views": 11733,
       "likes": 760,
       "comments": 27,
       "url": "https://youtube.com/watch?v=-3TxLqXCCiU"
@@ -2089,7 +2098,7 @@
       "id": "KJW2STWbHMc",
       "title": "CarX Drift Racing 3: Official 1.11.0 Update Trailer",
       "published_at": "2026-03-26T10:18:22Z",
-      "views": 11683,
+      "views": 11684,
       "likes": 456,
       "comments": 165,
       "url": "https://youtube.com/watch?v=KJW2STWbHMc"
@@ -2098,7 +2107,7 @@
       "id": "Wu3dj2QSOLU",
       "title": "CarX Drift Racing 2: \"Get a Grip\" Event",
       "published_at": "2024-07-25T15:11:47Z",
-      "views": 11678,
+      "views": 11680,
       "likes": 1114,
       "comments": 26,
       "url": "https://youtube.com/watch?v=Wu3dj2QSOLU"
@@ -2107,7 +2116,7 @@
       "id": "29rTLXEGc2c",
       "title": "CarX Drift Racing Online 2 is here!",
       "published_at": "2026-05-10T10:25:58Z",
-      "views": 11594,
+      "views": 11600,
       "likes": 443,
       "comments": 21,
       "url": "https://youtube.com/watch?v=29rTLXEGc2c"
@@ -2116,7 +2125,7 @@
       "id": "E_ZpNdYRDCA",
       "title": "CarX Drift Racing 3: Official 1.12.0 Update Trailer",
       "published_at": "2026-04-24T09:55:23Z",
-      "views": 11507,
+      "views": 11511,
       "likes": 329,
       "comments": 109,
       "url": "https://youtube.com/watch?v=E_ZpNdYRDCA"
@@ -2125,7 +2134,7 @@
       "id": "P_0-X0rfSUQ",
       "title": "CarX Drift Racing 2 1.11.0 Halloween Update",
       "published_at": "2020-10-29T14:48:49Z",
-      "views": 11384,
+      "views": 11385,
       "likes": 333,
       "comments": 41,
       "url": "https://youtube.com/watch?v=P_0-X0rfSUQ"
@@ -2134,46 +2143,46 @@
       "id": "M4arskh5mHM",
       "title": "CarX Drift Racing Online 2: Ebisu Complex",
       "published_at": "2025-11-20T10:07:59Z",
-      "views": 11273,
+      "views": 11276,
       "likes": 550,
       "comments": 84,
       "url": "https://youtube.com/watch?v=M4arskh5mHM"
     },
     {
-      "id": "oPD_yRenPoc",
-      "title": "CarX Drift Racing 3: Dominion Raceway",
-      "published_at": "2025-03-10T07:00:22Z",
-      "views": 11166,
-      "likes": 733,
-      "comments": 16,
-      "url": "https://youtube.com/watch?v=oPD_yRenPoc"
+      "id": "AOHf-LbW9JY",
+      "title": "CarX Drift Racing 2: LienSense SL80 Sayaka SPL",
+      "published_at": "2026-04-01T10:41:36Z",
+      "views": 11208,
+      "likes": 604,
+      "comments": 19,
+      "url": "https://youtube.com/watch?v=AOHf-LbW9JY"
     },
     {
       "id": "7xCEuBF1XlQ",
       "title": "CarX Drift Racing 3 new update is already here!",
       "published_at": "2026-07-06T10:16:46Z",
-      "views": 11165,
-      "likes": 590,
+      "views": 11174,
+      "likes": 591,
       "comments": 31,
       "url": "https://youtube.com/watch?v=7xCEuBF1XlQ"
+    },
+    {
+      "id": "oPD_yRenPoc",
+      "title": "CarX Drift Racing 3: Dominion Raceway",
+      "published_at": "2025-03-10T07:00:22Z",
+      "views": 11174,
+      "likes": 733,
+      "comments": 16,
+      "url": "https://youtube.com/watch?v=oPD_yRenPoc"
     },
     {
       "id": "Ulk0Ayza0Pg",
       "title": "CarX Drift Racing 3: 1.18.0 Developer Stream",
       "published_at": "2026-11-13T04:04:38Z",
-      "views": 11163,
+      "views": 11170,
       "likes": 131,
       "comments": 24,
       "url": "https://youtube.com/watch?v=Ulk0Ayza0Pg"
-    },
-    {
-      "id": "AOHf-LbW9JY",
-      "title": "CarX Drift Racing 2: LienSense SL80 Sayaka SPL",
-      "published_at": "2026-04-01T10:41:36Z",
-      "views": 11157,
-      "likes": 603,
-      "comments": 19,
-      "url": "https://youtube.com/watch?v=AOHf-LbW9JY"
     },
     {
       "id": "_E6qSKndxw4",
@@ -2197,7 +2206,7 @@
       "id": "PJHppwPFjtQ",
       "title": "Meet BoatRace 7 Sayaka Special in CarX Drift Racing 2!",
       "published_at": "2026-09-21T12:02:08Z",
-      "views": 10791,
+      "views": 10809,
       "likes": 187,
       "comments": 4,
       "url": "https://youtube.com/watch?v=PJHppwPFjtQ"
@@ -2206,7 +2215,7 @@
       "id": "CkcmL0cu62w",
       "title": "Meet Crimson Shinobi in CarX Drift Racing 3!",
       "published_at": "2026-09-24T14:30:38Z",
-      "views": 10781,
+      "views": 10800,
       "likes": 470,
       "comments": 17,
       "url": "https://youtube.com/watch?v=CkcmL0cu62w"
@@ -2224,7 +2233,7 @@
       "id": "z8NV1FAZTY0",
       "title": "Introducing Covert CC6 - CarX Drift Racing Online 2",
       "published_at": "2026-04-10T08:29:45Z",
-      "views": 10571,
+      "views": 10572,
       "likes": 863,
       "comments": 21,
       "url": "https://youtube.com/watch?v=z8NV1FAZTY0"
@@ -2239,10 +2248,28 @@
       "url": "https://youtube.com/watch?v=_bc9pWPM91U"
     },
     {
+      "id": "ESzbCe7HkUE",
+      "title": "CarX Drift Racing 3 - Official 1.19.0 Update Trailer",
+      "published_at": "2026-11-25T14:00:08Z",
+      "views": 10552,
+      "likes": 167,
+      "comments": 59,
+      "url": "https://youtube.com/watch?v=ESzbCe7HkUE"
+    },
+    {
+      "id": "JuPuUPK8Rls",
+      "title": "POV: You are waiting for the Kyoto TM28 in CarX Drift Racing Online 2 #carxdriftracingonline2",
+      "published_at": "2026-08-07T06:38:00Z",
+      "views": 10550,
+      "likes": 508,
+      "comments": 43,
+      "url": "https://youtube.com/watch?v=JuPuUPK8Rls"
+    },
+    {
       "id": "--REV2udqI8",
       "title": "Introducing the Nishimo SI3 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-18T17:22:17Z",
-      "views": 10530,
+      "views": 10531,
       "likes": 568,
       "comments": 34,
       "url": "https://youtube.com/watch?v=--REV2udqI8"
@@ -2251,19 +2278,19 @@
       "id": "mOyk7f2vC40",
       "title": "80% off for CarX Drift Racing Online for Nintendo Switch (US)!",
       "published_at": "2026-04-16T09:59:24Z",
-      "views": 10518,
+      "views": 10521,
       "likes": 442,
       "comments": 6,
       "url": "https://youtube.com/watch?v=mOyk7f2vC40"
     },
     {
-      "id": "ESzbCe7HkUE",
-      "title": "CarX Drift Racing 3 - Official 1.19.0 Update Trailer",
-      "published_at": "2026-11-25T14:00:08Z",
-      "views": 10396,
-      "likes": 166,
-      "comments": 58,
-      "url": "https://youtube.com/watch?v=ESzbCe7HkUE"
+      "id": "tm2K-65o3Hs",
+      "title": "We Lost the Key to Our Game 😱#carxtechnologies #carxdriftracing #carxstreet",
+      "published_at": "2026-06-26T14:43:53Z",
+      "views": 10460,
+      "likes": 595,
+      "comments": 98,
+      "url": "https://youtube.com/watch?v=tm2K-65o3Hs"
     },
     {
       "id": "IPx7DD2oVZY",
@@ -2275,37 +2302,28 @@
       "url": "https://youtube.com/watch?v=IPx7DD2oVZY"
     },
     {
+      "id": "_ltRdXhrSMs",
+      "title": "Halloween Special Events and how we make them!  #carxtechnologies #halloween #halloweenupdate",
+      "published_at": "2026-10-31T01:00:37Z",
+      "views": 10359,
+      "likes": 223,
+      "comments": 17,
+      "url": "https://youtube.com/watch?v=_ltRdXhrSMs"
+    },
+    {
       "id": "B0VK8rxMuVU",
       "title": "Intdroducing BNM 36E in CarX Drift Racing Online 2!",
       "published_at": "2026-08-03T10:07:26Z",
-      "views": 10313,
+      "views": 10332,
       "likes": 565,
       "comments": 28,
       "url": "https://youtube.com/watch?v=B0VK8rxMuVU"
     },
     {
-      "id": "_ltRdXhrSMs",
-      "title": "Halloween Special Events and how we make them!  #carxtechnologies #halloween #halloweenupdate",
-      "published_at": "2026-10-31T01:00:37Z",
-      "views": 10271,
-      "likes": 222,
-      "comments": 17,
-      "url": "https://youtube.com/watch?v=_ltRdXhrSMs"
-    },
-    {
-      "id": "tm2K-65o3Hs",
-      "title": "We Lost the Key to Our Game 😱#carxtechnologies #carxdriftracing #carxstreet",
-      "published_at": "2026-06-26T14:43:53Z",
-      "views": 10186,
-      "likes": 574,
-      "comments": 96,
-      "url": "https://youtube.com/watch?v=tm2K-65o3Hs"
-    },
-    {
       "id": "7WsToVLLZM4",
       "title": "Introducing Kyoto YRS in CarX Drift Racing Online 2!",
       "published_at": "2026-09-01T13:27:47Z",
-      "views": 10137,
+      "views": 10141,
       "likes": 434,
       "comments": 33,
       "url": "https://youtube.com/watch?v=7WsToVLLZM4"
@@ -2314,10 +2332,19 @@
       "id": "KvJtpoqOQJY",
       "title": "CarX Drift Racing Online 2: Early Access Launch Announcement",
       "published_at": "2026-04-30T15:31:47Z",
-      "views": 10044,
+      "views": 10045,
       "likes": 334,
       "comments": 72,
       "url": "https://youtube.com/watch?v=KvJtpoqOQJY"
+    },
+    {
+      "id": "tlnELvF1XjQ",
+      "title": "CarX Drift Racing Online 2: Customization process",
+      "published_at": "2026-05-05T14:35:58Z",
+      "views": 9997,
+      "likes": 535,
+      "comments": 22,
+      "url": "https://youtube.com/watch?v=tlnELvF1XjQ"
     },
     {
       "id": "gKD4awHfgGI",
@@ -2327,15 +2354,6 @@
       "likes": 547,
       "comments": 43,
       "url": "https://youtube.com/watch?v=gKD4awHfgGI"
-    },
-    {
-      "id": "tlnELvF1XjQ",
-      "title": "CarX Drift Racing Online 2: Customization process",
-      "published_at": "2026-05-05T14:35:58Z",
-      "views": 9993,
-      "likes": 535,
-      "comments": 22,
-      "url": "https://youtube.com/watch?v=tlnELvF1XjQ"
     },
     {
       "id": "Eisyj7SrMII",
@@ -2359,7 +2377,7 @@
       "id": "XIgmeK-O3P8",
       "title": "CarX Drift Racing 2: Open Borders Event",
       "published_at": "2023-10-23T16:00:27Z",
-      "views": 9784,
+      "views": 9785,
       "likes": 813,
       "comments": 22,
       "url": "https://youtube.com/watch?v=XIgmeK-O3P8"
@@ -2368,16 +2386,25 @@
       "id": "vSSozwuHJ9g",
       "title": "CarX Drift Racing Online 2: Fuji Speedway",
       "published_at": "2026-03-10T21:20:48Z",
-      "views": 9762,
+      "views": 9764,
       "likes": 516,
       "comments": 124,
       "url": "https://youtube.com/watch?v=vSSozwuHJ9g"
     },
     {
+      "id": "h2rzroOe2ns",
+      "title": "It's official - CarX Drift Racing Online 2 supports VR!",
+      "published_at": "2026-10-23T14:54:20Z",
+      "views": 9666,
+      "likes": 369,
+      "comments": 28,
+      "url": "https://youtube.com/watch?v=h2rzroOe2ns"
+    },
+    {
       "id": "bH25ZfAMyIQ",
       "title": "CarX Drift Racing Online 2 | First Early Access Content Update | 0.19.1 Official Trailer",
       "published_at": "2026-07-01T14:18:09Z",
-      "views": 9648,
+      "views": 9651,
       "likes": 367,
       "comments": 93,
       "url": "https://youtube.com/watch?v=bH25ZfAMyIQ"
@@ -2395,7 +2422,7 @@
       "id": "nuhAUYFzaac",
       "title": "BX-13 Engine is coming to CarX Drift Racing Online!",
       "published_at": "2025-07-08T07:13:24Z",
-      "views": 9614,
+      "views": 9616,
       "likes": 654,
       "comments": 62,
       "url": "https://youtube.com/watch?v=nuhAUYFzaac"
@@ -2404,25 +2431,16 @@
       "id": "mx1PxZpP3iU",
       "title": "CarX Drift Racing Online: 2.25.1 Update Developer  Gameplay (No commentary)",
       "published_at": "2025-05-01T03:06:34Z",
-      "views": 9613,
+      "views": 9614,
       "likes": 198,
       "comments": 51,
       "url": "https://youtube.com/watch?v=mx1PxZpP3iU"
     },
     {
-      "id": "h2rzroOe2ns",
-      "title": "It's official - CarX Drift Racing Online 2 supports VR!",
-      "published_at": "2026-10-23T14:54:20Z",
-      "views": 9606,
-      "likes": 367,
-      "comments": 28,
-      "url": "https://youtube.com/watch?v=h2rzroOe2ns"
-    },
-    {
       "id": "ibNxbt8CtDE",
       "title": "Introducing the Nishimo SI5 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-20T10:55:15Z",
-      "views": 9585,
+      "views": 9587,
       "likes": 501,
       "comments": 29,
       "url": "https://youtube.com/watch?v=ibNxbt8CtDE"
@@ -2431,7 +2449,7 @@
       "id": "mZjMg2mRTdo",
       "title": "Introducing Kyoto S80 - CarX Drift Racing Online 2",
       "published_at": "2026-04-14T14:56:58Z",
-      "views": 9405,
+      "views": 9408,
       "likes": 767,
       "comments": 21,
       "url": "https://youtube.com/watch?v=mZjMg2mRTdo"
@@ -2449,7 +2467,7 @@
       "id": "5s-fw9aN6Uo",
       "title": "CarX Drift Racing 3: Kami Road Tandem",
       "published_at": "2025-04-08T12:41:17Z",
-      "views": 9312,
+      "views": 9314,
       "likes": 632,
       "comments": 23,
       "url": "https://youtube.com/watch?v=5s-fw9aN6Uo"
@@ -2458,7 +2476,7 @@
       "id": "3r4wh6KNiAE",
       "title": "CarX Drift Racing 2: DTM 46 vs Nimble",
       "published_at": "2024-08-13T12:24:57Z",
-      "views": 9279,
+      "views": 9281,
       "likes": 663,
       "comments": 12,
       "url": "https://youtube.com/watch?v=3r4wh6KNiAE"
@@ -2473,6 +2491,15 @@
       "url": "https://youtube.com/watch?v=T8ZSh-VUgak"
     },
     {
+      "id": "3sQMnubQGrY",
+      "title": "CarX Drift Racing 2: \"Autosport Grind\" Event.",
+      "published_at": "2024-01-29T16:01:57Z",
+      "views": 9192,
+      "likes": 718,
+      "comments": 17,
+      "url": "https://youtube.com/watch?v=3sQMnubQGrY"
+    },
+    {
       "id": "SGPFz2hQrNg",
       "title": "CarX Drift Racing 2: Introducing Jet-Kun Sayaka Special",
       "published_at": "2024-06-07T20:28:44Z",
@@ -2480,15 +2507,6 @@
       "likes": 655,
       "comments": 29,
       "url": "https://youtube.com/watch?v=SGPFz2hQrNg"
-    },
-    {
-      "id": "3sQMnubQGrY",
-      "title": "CarX Drift Racing 2: \"Autosport Grind\" Event.",
-      "published_at": "2024-01-29T16:01:57Z",
-      "views": 9162,
-      "likes": 717,
-      "comments": 17,
-      "url": "https://youtube.com/watch?v=3sQMnubQGrY"
     },
     {
       "id": "swC5B_Am3Qk",
@@ -2503,7 +2521,7 @@
       "id": "5H0VCYPCoIs",
       "title": "Trip to Fuji Speedway!",
       "published_at": "2026-04-07T12:36:22Z",
-      "views": 9055,
+      "views": 9056,
       "likes": 499,
       "comments": 26,
       "url": "https://youtube.com/watch?v=5H0VCYPCoIs"
@@ -2512,7 +2530,7 @@
       "id": "nPUKCrzVRnY",
       "title": "Introducing BNM M92 Fallen King",
       "published_at": "2026-09-25T10:19:41Z",
-      "views": 9023,
+      "views": 9042,
       "likes": 423,
       "comments": 13,
       "url": "https://youtube.com/watch?v=nPUKCrzVRnY"
@@ -2521,7 +2539,7 @@
       "id": "QRd-txD6xDw",
       "title": "CarX Drift Racing Online 2 new 0.21.0 update is already available!",
       "published_at": "2026-10-07T14:36:48Z",
-      "views": 8973,
+      "views": 8993,
       "likes": 265,
       "comments": 23,
       "url": "https://youtube.com/watch?v=QRd-txD6xDw"
@@ -2530,7 +2548,7 @@
       "id": "JXk4QPGO9HY",
       "title": "Gunma Cycle Sport Center Circuit has arrived in CarX Drift Racing 3!",
       "published_at": "2026-07-03T12:28:26Z",
-      "views": 8964,
+      "views": 8968,
       "likes": 383,
       "comments": 13,
       "url": "https://youtube.com/watch?v=JXk4QPGO9HY"
@@ -2548,7 +2566,7 @@
       "id": "ECXdoz6W6_U",
       "title": "Introducing the Joe’s MST20 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-29T14:32:02Z",
-      "views": 8786,
+      "views": 8788,
       "likes": 703,
       "comments": 18,
       "url": "https://youtube.com/watch?v=ECXdoz6W6_U"
@@ -2575,7 +2593,7 @@
       "id": "6eGSD5QSpB0",
       "title": "CarX Drift Racing Online is 80% off on Nintendo Switch (EU)!",
       "published_at": "2026-04-03T15:31:39Z",
-      "views": 8629,
+      "views": 8634,
       "likes": 249,
       "comments": 19,
       "url": "https://youtube.com/watch?v=6eGSD5QSpB0"
@@ -2584,7 +2602,7 @@
       "id": "or1S3hCppho",
       "title": "CarX Drift Racing Online: 2.26.0 Update is here already!",
       "published_at": "2025-07-22T07:38:49Z",
-      "views": 8595,
+      "views": 8597,
       "likes": 436,
       "comments": 21,
       "url": "https://youtube.com/watch?v=or1S3hCppho"
@@ -2602,7 +2620,7 @@
       "id": "vuqfVgLRPbU",
       "title": "CarX Street: Догонялки по Ванганам",
       "published_at": "2026-07-03T15:21:59Z",
-      "views": 8584,
+      "views": 8585,
       "likes": 224,
       "comments": 37,
       "url": "https://youtube.com/watch?v=vuqfVgLRPbU"
@@ -2620,10 +2638,19 @@
       "id": "CbQA56la-F0",
       "title": "CarX Drift Racing 2: Springstone Run",
       "published_at": "2023-11-22T10:03:22Z",
-      "views": 8506,
+      "views": 8507,
       "likes": 923,
       "comments": 24,
       "url": "https://youtube.com/watch?v=CbQA56la-F0"
+    },
+    {
+      "id": "wkefQF36_3o",
+      "title": "CarX Drift Racing 2: Tandem action!",
+      "published_at": "2025-07-30T12:10:40Z",
+      "views": 8395,
+      "likes": 380,
+      "comments": 20,
+      "url": "https://youtube.com/watch?v=wkefQF36_3o"
     },
     {
       "id": "yay-YpYUObo",
@@ -2633,15 +2660,6 @@
       "likes": 496,
       "comments": 43,
       "url": "https://youtube.com/watch?v=yay-YpYUObo"
-    },
-    {
-      "id": "wkefQF36_3o",
-      "title": "CarX Drift Racing 2: Tandem action!",
-      "published_at": "2025-07-30T12:10:40Z",
-      "views": 8363,
-      "likes": 379,
-      "comments": 20,
-      "url": "https://youtube.com/watch?v=wkefQF36_3o"
     },
     {
       "id": "JC1Wb6pdW6k",
@@ -2665,7 +2683,7 @@
       "id": "hb99Wj5_drs",
       "title": "CarX Drift Racing 2: Special Delivery Event",
       "published_at": "2023-10-19T16:11:36Z",
-      "views": 8265,
+      "views": 8266,
       "likes": 724,
       "comments": 17,
       "url": "https://youtube.com/watch?v=hb99Wj5_drs"
@@ -2674,7 +2692,7 @@
       "id": "QiE8E3WukPU",
       "title": "CarX Drift Racing 2 1.28.0 Update: SL80",
       "published_at": "2023-10-13T13:03:05Z",
-      "views": 8204,
+      "views": 8208,
       "likes": 771,
       "comments": 54,
       "url": "https://youtube.com/watch?v=QiE8E3WukPU"
@@ -2683,7 +2701,7 @@
       "id": "F3j22KwvbWw",
       "title": "Meet Kyoto XS100 in CarX Drift Racing Online 2!",
       "published_at": "2026-08-03T13:09:06Z",
-      "views": 8114,
+      "views": 8120,
       "likes": 415,
       "comments": 37,
       "url": "https://youtube.com/watch?v=F3j22KwvbWw"
@@ -2692,7 +2710,7 @@
       "id": "fJeelV5YEek",
       "title": "CarX Drift Racing Online 2 – Dominion Raceway Official Trailer",
       "published_at": "2026-06-08T13:38:13Z",
-      "views": 8112,
+      "views": 8113,
       "likes": 242,
       "comments": 71,
       "url": "https://youtube.com/watch?v=fJeelV5YEek"
@@ -2716,19 +2734,37 @@
       "url": "https://youtube.com/watch?v=F_b5hnRYOWk"
     },
     {
+      "id": "kSOG48kxC7M",
+      "title": "CarX Street Mobile - Monster Mayhem Update!",
+      "published_at": "2026-11-02T10:21:33Z",
+      "views": 7941,
+      "likes": 347,
+      "comments": 36,
+      "url": "https://youtube.com/watch?v=kSOG48kxC7M"
+    },
+    {
       "id": "syY_M3DkoGo",
       "title": "Introducing the B46 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-24T15:23:59Z",
-      "views": 7904,
+      "views": 7905,
       "likes": 556,
       "comments": 15,
       "url": "https://youtube.com/watch?v=syY_M3DkoGo"
     },
     {
+      "id": "C7zzfBZwikc",
+      "title": "Are you ready for Kyoto TM100?",
+      "published_at": "2026-11-03T11:27:36Z",
+      "views": 7900,
+      "likes": 407,
+      "comments": 25,
+      "url": "https://youtube.com/watch?v=C7zzfBZwikc"
+    },
+    {
       "id": "jFbqHakfcH0",
       "title": "CarX Drift Racing 2: Halloween Event",
       "published_at": "2023-10-27T08:26:30Z",
-      "views": 7897,
+      "views": 7898,
       "likes": 658,
       "comments": 17,
       "url": "https://youtube.com/watch?v=jFbqHakfcH0"
@@ -2746,25 +2782,16 @@
       "id": "hLrMZyinjRI",
       "title": "CarX Drift Racing 3 Special: FXZ34!",
       "published_at": "2026-07-29T10:30:04Z",
-      "views": 7850,
+      "views": 7853,
       "likes": 259,
       "comments": 18,
       "url": "https://youtube.com/watch?v=hLrMZyinjRI"
     },
     {
-      "id": "C7zzfBZwikc",
-      "title": "Are you ready for Kyoto TM100?",
-      "published_at": "2026-11-03T11:27:36Z",
-      "views": 7839,
-      "likes": 405,
-      "comments": 25,
-      "url": "https://youtube.com/watch?v=C7zzfBZwikc"
-    },
-    {
       "id": "6LyaMPRCH-U",
       "title": "CarX Street music vibe check for you!",
       "published_at": "2025-06-13T20:57:15Z",
-      "views": 7819,
+      "views": 7821,
       "likes": 539,
       "comments": 31,
       "url": "https://youtube.com/watch?v=6LyaMPRCH-U"
@@ -2788,19 +2815,10 @@
       "url": "https://youtube.com/watch?v=taGHqbLjErc"
     },
     {
-      "id": "kSOG48kxC7M",
-      "title": "CarX Street Mobile - Monster Mayhem Update!",
-      "published_at": "2026-11-02T10:21:33Z",
-      "views": 7753,
-      "likes": 340,
-      "comments": 36,
-      "url": "https://youtube.com/watch?v=kSOG48kxC7M"
-    },
-    {
       "id": "xORMpFR2bFs",
       "title": "Meet Nishimo Z37!",
       "published_at": "2026-09-04T14:18:15Z",
-      "views": 7699,
+      "views": 7704,
       "likes": 403,
       "comments": 17,
       "url": "https://youtube.com/watch?v=xORMpFR2bFs"
@@ -2809,7 +2827,7 @@
       "id": "f-rVTga7VHY",
       "title": "Introducing BNM M4R \"Absolute Drift Machine\"!",
       "published_at": "2026-07-24T05:51:20Z",
-      "views": 7694,
+      "views": 7697,
       "likes": 418,
       "comments": 21,
       "url": "https://youtube.com/watch?v=f-rVTga7VHY"
@@ -2818,7 +2836,7 @@
       "id": "yoYN7DX4LL8",
       "title": "Are you ready? #carxstreet",
       "published_at": "2025-06-12T21:53:44Z",
-      "views": 7660,
+      "views": 7661,
       "likes": 617,
       "comments": 75,
       "url": "https://youtube.com/watch?v=yoYN7DX4LL8"
@@ -2827,8 +2845,8 @@
       "id": "rlefzw0rrAM",
       "title": "🔥Gunma Cycle Sports Center in CarX Technologies games! #gunsai #carxtechnologies #dro2 #dr3 #drift",
       "published_at": "2026-09-29T15:24:44Z",
-      "views": 7615,
-      "likes": 298,
+      "views": 7644,
+      "likes": 299,
       "comments": 32,
       "url": "https://youtube.com/watch?v=rlefzw0rrAM"
     },
@@ -2836,7 +2854,7 @@
       "id": "C_4kGmU5DBE",
       "title": "CarX Drift Racing Online 2: Tuning demo",
       "published_at": "2026-05-06T06:34:55Z",
-      "views": 7607,
+      "views": 7622,
       "likes": 394,
       "comments": 7,
       "url": "https://youtube.com/watch?v=C_4kGmU5DBE"
@@ -2845,7 +2863,7 @@
       "id": "cJmN-aJ28l8",
       "title": "CarX Drift Racing 3: Ebisu Tandem #carxdriftracing3 #carxtechnologies",
       "published_at": "2025-04-29T14:54:00Z",
-      "views": 7542,
+      "views": 7545,
       "likes": 420,
       "comments": 23,
       "url": "https://youtube.com/watch?v=cJmN-aJ28l8"
@@ -2863,10 +2881,19 @@
       "id": "zZUMlh4CfL0",
       "title": "CarX Drift Racing Online 2 – Car Damage Demo",
       "published_at": "2026-05-14T09:47:39Z",
-      "views": 7475,
+      "views": 7481,
       "likes": 201,
       "comments": 74,
       "url": "https://youtube.com/watch?v=zZUMlh4CfL0"
+    },
+    {
+      "id": "0K_dlCJBaVg",
+      "title": "Sunset City is waiting! #carxstreet",
+      "published_at": "2025-06-09T14:34:35Z",
+      "views": 7477,
+      "likes": 605,
+      "comments": 56,
+      "url": "https://youtube.com/watch?v=0K_dlCJBaVg"
     },
     {
       "id": "UqX5YKsDe6A",
@@ -2876,15 +2903,6 @@
       "likes": 274,
       "comments": 90,
       "url": "https://youtube.com/watch?v=UqX5YKsDe6A"
-    },
-    {
-      "id": "0K_dlCJBaVg",
-      "title": "Sunset City is waiting! #carxstreet",
-      "published_at": "2025-06-09T14:34:35Z",
-      "views": 7466,
-      "likes": 604,
-      "comments": 56,
-      "url": "https://youtube.com/watch?v=0K_dlCJBaVg"
     },
     {
       "id": "UXuLoVADh8Q",
@@ -2917,7 +2935,7 @@
       "id": "7QeroOjfuIQ",
       "title": "CarX Street OST check!",
       "published_at": "2025-06-25T14:53:37Z",
-      "views": 7343,
+      "views": 7345,
       "likes": 373,
       "comments": 34,
       "url": "https://youtube.com/watch?v=7QeroOjfuIQ"
@@ -2926,8 +2944,8 @@
       "id": "ClH2e0CluCs",
       "title": "You Asked. We Might Bring It Back. #carxtechnologies #driftracing #carx #carxdriftracing",
       "published_at": "2026-07-31T15:32:04Z",
-      "views": 7304,
-      "likes": 438,
+      "views": 7311,
+      "likes": 439,
       "comments": 64,
       "url": "https://youtube.com/watch?v=ClH2e0CluCs"
     },
@@ -2935,7 +2953,7 @@
       "id": "8UiJu4Xe8nE",
       "title": "Introducing the Nishimo 34R in CarX Drift Racing Online 2!",
       "published_at": "2026-04-28T07:01:10Z",
-      "views": 7251,
+      "views": 7254,
       "likes": 632,
       "comments": 19,
       "url": "https://youtube.com/watch?v=8UiJu4Xe8nE"
@@ -2953,16 +2971,25 @@
       "id": "6vMxls2-9Ew",
       "title": "Summertime magic with Thunderstrike",
       "published_at": "2024-01-16T09:00:04Z",
-      "views": 7177,
+      "views": 7178,
       "likes": 676,
       "comments": 18,
       "url": "https://youtube.com/watch?v=6vMxls2-9Ew"
     },
     {
+      "id": "o7n2Ol_1kTY",
+      "title": "Milton Drive Racenova Fun",
+      "published_at": "2024-08-14T07:01:36Z",
+      "views": 7106,
+      "likes": 627,
+      "comments": 34,
+      "url": "https://youtube.com/watch?v=o7n2Ol_1kTY"
+    },
+    {
       "id": "INYG3OVcq4U",
       "title": "CarX Drift Racing Online 2 OST!",
       "published_at": "2026-05-05T08:41:50Z",
-      "views": 7088,
+      "views": 7093,
       "likes": 426,
       "comments": 12,
       "url": "https://youtube.com/watch?v=INYG3OVcq4U"
@@ -2977,19 +3004,10 @@
       "url": "https://youtube.com/watch?v=XU6JyY7vk_8"
     },
     {
-      "id": "o7n2Ol_1kTY",
-      "title": "Milton Drive Racenova Fun",
-      "published_at": "2024-08-14T07:01:36Z",
-      "views": 7066,
-      "likes": 626,
-      "comments": 34,
-      "url": "https://youtube.com/watch?v=o7n2Ol_1kTY"
-    },
-    {
       "id": "Qz_zuPw1yUA",
       "title": "CarX Drift Racing 2: Kami Road at night",
       "published_at": "2024-10-10T08:37:46Z",
-      "views": 7062,
+      "views": 7063,
       "likes": 548,
       "comments": 20,
       "url": "https://youtube.com/watch?v=Qz_zuPw1yUA"
@@ -2998,7 +3016,7 @@
       "id": "UhMmR4V5558",
       "title": "CarX Drift Racing 2 1.28.0 Update: SL80 Special",
       "published_at": "2023-10-18T15:24:08Z",
-      "views": 7037,
+      "views": 7038,
       "likes": 582,
       "comments": 19,
       "url": "https://youtube.com/watch?v=UhMmR4V5558"
@@ -3070,7 +3088,7 @@
       "id": "FxKAgCEzkQY",
       "title": "CarX Technologies on Steam 2026 Spring Sale!",
       "published_at": "2026-03-19T18:48:10Z",
-      "views": 6820,
+      "views": 6822,
       "likes": 239,
       "comments": 33,
       "url": "https://youtube.com/watch?v=FxKAgCEzkQY"
@@ -3079,7 +3097,7 @@
       "id": "D-QPIfOfxAw",
       "title": "Hachi-Roku vs Phoenix NX: Touge Drift",
       "published_at": "2024-07-18T13:30:52Z",
-      "views": 6810,
+      "views": 6811,
       "likes": 662,
       "comments": 24,
       "url": "https://youtube.com/watch?v=D-QPIfOfxAw"
@@ -3094,46 +3112,46 @@
       "url": "https://youtube.com/watch?v=wLkd27Idii4"
     },
     {
+      "id": "UfGRMX9KmwU",
+      "title": "So what you can do with livery editor in CarX Drift Racing 3? Everything!",
+      "published_at": "2026-11-10T16:07:52Z",
+      "views": 6724,
+      "likes": 231,
+      "comments": 22,
+      "url": "https://youtube.com/watch?v=UfGRMX9KmwU"
+    },
+    {
       "id": "tk2cfv5EZAk",
       "title": "CarX Drift Racing Online presents: Flare ZR",
       "published_at": "2025-07-04T15:15:40Z",
-      "views": 6643,
+      "views": 6644,
       "likes": 429,
       "comments": 38,
       "url": "https://youtube.com/watch?v=tk2cfv5EZAk"
     },
     {
-      "id": "Z438Ot62NtU",
-      "title": "Flare ZR is here!",
-      "published_at": "2025-07-09T14:43:20Z",
-      "views": 6616,
-      "likes": 388,
-      "comments": 33,
-      "url": "https://youtube.com/watch?v=Z438Ot62NtU"
-    },
-    {
       "id": "ypP5hJlEt9E",
       "title": "Introducing Kyoto S80 Redline!",
       "published_at": "2026-07-23T10:32:24Z",
-      "views": 6605,
+      "views": 6624,
       "likes": 299,
       "comments": 26,
       "url": "https://youtube.com/watch?v=ypP5hJlEt9E"
     },
     {
-      "id": "UfGRMX9KmwU",
-      "title": "So what you can do with livery editor in CarX Drift Racing 3? Everything!",
-      "published_at": "2026-11-10T16:07:52Z",
-      "views": 6571,
-      "likes": 228,
-      "comments": 22,
-      "url": "https://youtube.com/watch?v=UfGRMX9KmwU"
+      "id": "Z438Ot62NtU",
+      "title": "Flare ZR is here!",
+      "published_at": "2025-07-09T14:43:20Z",
+      "views": 6619,
+      "likes": 388,
+      "comments": 33,
+      "url": "https://youtube.com/watch?v=Z438Ot62NtU"
     },
     {
       "id": "ozmsYfnxRQU",
       "title": "CarX Drift Racing 2: All Stars Event",
       "published_at": "2024-07-22T15:08:03Z",
-      "views": 6505,
+      "views": 6506,
       "likes": 239,
       "comments": 32,
       "url": "https://youtube.com/watch?v=ozmsYfnxRQU"
@@ -3151,7 +3169,7 @@
       "id": "oW2kG9XOfpU",
       "title": "CarX Drift Racing 2 1.28.0 Update: Zephyr",
       "published_at": "2023-10-17T10:33:33Z",
-      "views": 6398,
+      "views": 6400,
       "likes": 555,
       "comments": 38,
       "url": "https://youtube.com/watch?v=oW2kG9XOfpU"
@@ -3175,6 +3193,15 @@
       "url": "https://youtube.com/watch?v=NyxqyspV4gg"
     },
     {
+      "id": "pFx0NkOJB3E",
+      "title": "CarX Drift Racing 3: Обновление 1.19.0 с разработчиками",
+      "published_at": "2026-11-26T04:03:49Z",
+      "views": 6271,
+      "likes": 78,
+      "comments": 7,
+      "url": "https://youtube.com/watch?v=pFx0NkOJB3E"
+    },
+    {
       "id": "XyyoBpV8XZs",
       "title": "CarX Drift Racing 2: Winter Drift",
       "published_at": "2023-12-14T08:53:59Z",
@@ -3182,15 +3209,6 @@
       "likes": 582,
       "comments": 17,
       "url": "https://youtube.com/watch?v=XyyoBpV8XZs"
-    },
-    {
-      "id": "pFx0NkOJB3E",
-      "title": "CarX Drift Racing 3: Обновление 1.19.0 с разработчиками",
-      "published_at": "2026-11-26T04:03:49Z",
-      "views": 6246,
-      "likes": 77,
-      "comments": 7,
-      "url": "https://youtube.com/watch?v=pFx0NkOJB3E"
     },
     {
       "id": "lNNXZK1oAuI",
@@ -3211,6 +3229,15 @@
       "url": "https://youtube.com/watch?v=6A79E-2KJsM"
     },
     {
+      "id": "asvp88SrcK8",
+      "title": "New CarX Drift Racing 3 update!",
+      "published_at": "2026-11-27T11:44:47Z",
+      "views": 6209,
+      "likes": 203,
+      "comments": 13,
+      "url": "https://youtube.com/watch?v=asvp88SrcK8"
+    },
+    {
       "id": "RfVxXqSy1po",
       "title": "CarX Drift Racing 2: \"Two Worlds\" Event",
       "published_at": "2023-12-14T16:04:07Z",
@@ -3223,7 +3250,7 @@
       "id": "EBw6O9dp5oo",
       "title": "Parking Rivalry",
       "published_at": "2024-07-04T15:23:41Z",
-      "views": 6154,
+      "views": 6155,
       "likes": 507,
       "comments": 12,
       "url": "https://youtube.com/watch?v=EBw6O9dp5oo"
@@ -3232,7 +3259,7 @@
       "id": "zsy2odHIxA4",
       "title": "Choose your first car with heart! #carxstreet",
       "published_at": "2025-06-17T15:00:41Z",
-      "views": 6082,
+      "views": 6083,
       "likes": 492,
       "comments": 22,
       "url": "https://youtube.com/watch?v=zsy2odHIxA4"
@@ -3241,7 +3268,7 @@
       "id": "zRFVH87wdS4",
       "title": "CarX Drift Racing 2: 2026 Hanami Event",
       "published_at": "2026-04-29T13:59:36Z",
-      "views": 6062,
+      "views": 6069,
       "likes": 173,
       "comments": 31,
       "url": "https://youtube.com/watch?v=zRFVH87wdS4"
@@ -3274,6 +3301,15 @@
       "url": "https://youtube.com/watch?v=rsM25EMjD3k"
     },
     {
+      "id": "LxSFEY7pi6c",
+      "title": "The most popular custom map...",
+      "published_at": "2026-11-12T09:53:57Z",
+      "views": 5924,
+      "likes": 197,
+      "comments": 27,
+      "url": "https://youtube.com/watch?v=LxSFEY7pi6c"
+    },
+    {
       "id": "3lm4pzd7ISg",
       "title": "CarX Drift Racing Online: Development Update (ep.7)",
       "published_at": "2024-07-19T15:16:52Z",
@@ -3299,24 +3335,6 @@
       "likes": 502,
       "comments": 16,
       "url": "https://youtube.com/watch?v=GpsSba1DyAE"
-    },
-    {
-      "id": "asvp88SrcK8",
-      "title": "New CarX Drift Racing 3 update!",
-      "published_at": "2026-11-27T11:44:47Z",
-      "views": 5883,
-      "likes": 196,
-      "comments": 13,
-      "url": "https://youtube.com/watch?v=asvp88SrcK8"
-    },
-    {
-      "id": "LxSFEY7pi6c",
-      "title": "The most popular custom map...",
-      "published_at": "2026-11-12T09:53:57Z",
-      "views": 5812,
-      "likes": 195,
-      "comments": 27,
-      "url": "https://youtube.com/watch?v=LxSFEY7pi6c"
     },
     {
       "id": "ygSjHcTJe1w",
@@ -3355,6 +3373,15 @@
       "url": "https://youtube.com/watch?v=_8uxmASzi6s"
     },
     {
+      "id": "tD2Yz9h_WO8",
+      "title": "CarX Drift Racing 3: Стрим с разработчиками",
+      "published_at": "2025-11-02T04:03:37Z",
+      "views": 5676,
+      "likes": 158,
+      "comments": 16,
+      "url": "https://youtube.com/watch?v=tD2Yz9h_WO8"
+    },
+    {
       "id": "MeDrGA9RcII",
       "title": "CarX Drift Racing 2: Careless Drifter Event",
       "published_at": "2023-11-03T18:11:04Z",
@@ -3364,31 +3391,22 @@
       "url": "https://youtube.com/watch?v=MeDrGA9RcII"
     },
     {
-      "id": "tD2Yz9h_WO8",
-      "title": "CarX Drift Racing 3: Стрим с разработчиками",
-      "published_at": "2025-11-02T04:03:37Z",
-      "views": 5675,
-      "likes": 158,
-      "comments": 16,
-      "url": "https://youtube.com/watch?v=tD2Yz9h_WO8"
+      "id": "3fYbM383otM",
+      "title": "The ultimate test of your driving skills is here!",
+      "published_at": "2026-11-06T12:26:40Z",
+      "views": 5620,
+      "likes": 228,
+      "comments": 14,
+      "url": "https://youtube.com/watch?v=3fYbM383otM"
     },
     {
       "id": "xENV9zn2XFA",
       "title": "CarX Drift Racing 3: Developer Stream",
       "published_at": "2026-07-24T03:52:44Z",
-      "views": 5572,
+      "views": 5573,
       "likes": 140,
       "comments": 15,
       "url": "https://youtube.com/watch?v=xENV9zn2XFA"
-    },
-    {
-      "id": "3fYbM383otM",
-      "title": "The ultimate test of your driving skills is here!",
-      "published_at": "2026-11-06T12:26:40Z",
-      "views": 5516,
-      "likes": 225,
-      "comments": 13,
-      "url": "https://youtube.com/watch?v=3fYbM383otM"
     },
     {
       "id": "WkK74WT1yKs",
@@ -3421,7 +3439,7 @@
       "id": "eXK6iQdBVFA",
       "title": "Feel the Sunset City vibe! #carxstreet",
       "published_at": "2025-06-17T15:09:06Z",
-      "views": 5386,
+      "views": 5387,
       "likes": 352,
       "comments": 23,
       "url": "https://youtube.com/watch?v=eXK6iQdBVFA"
@@ -3430,7 +3448,7 @@
       "id": "i90VDdkPH5s",
       "title": "CarX Drift Racing Online 2: Developer stream",
       "published_at": "2026-04-11T05:59:04Z",
-      "views": 5374,
+      "views": 5379,
       "likes": 113,
       "comments": 21,
       "url": "https://youtube.com/watch?v=i90VDdkPH5s"
@@ -3448,7 +3466,7 @@
       "id": "UuFfsJzHMuI",
       "title": "Nimble VS Rolla ZR",
       "published_at": "2024-07-03T07:21:19Z",
-      "views": 5349,
+      "views": 5350,
       "likes": 509,
       "comments": 22,
       "url": "https://youtube.com/watch?v=UuFfsJzHMuI"
@@ -3466,10 +3484,19 @@
       "id": "ZOIe62dwVek",
       "title": "CarX Drift Racing 2 1.28.0 Update: SL80 Special № 2",
       "published_at": "2023-10-20T11:30:50Z",
-      "views": 5265,
+      "views": 5266,
       "likes": 471,
       "comments": 13,
       "url": "https://youtube.com/watch?v=ZOIe62dwVek"
+    },
+    {
+      "id": "5QUOxPiG27Q",
+      "title": "CarX Drift Racing 3: Huge new update with developers!",
+      "published_at": "2026-11-27T03:47:02Z",
+      "views": 5201,
+      "likes": 77,
+      "comments": 13,
+      "url": "https://youtube.com/watch?v=5QUOxPiG27Q"
     },
     {
       "id": "1uqLNHXGTr4",
@@ -3493,19 +3520,19 @@
       "id": "S3yW8Zj7rCM",
       "title": "CarX Drift Racing Online 2: Технический тест с разработчиками",
       "published_at": "2026-04-03T05:19:01Z",
-      "views": 5142,
+      "views": 5144,
       "likes": 120,
       "comments": 25,
       "url": "https://youtube.com/watch?v=S3yW8Zj7rCM"
     },
     {
-      "id": "5QUOxPiG27Q",
-      "title": "CarX Drift Racing 3: Huge new update with developers!",
-      "published_at": "2026-11-27T03:47:02Z",
-      "views": 5132,
-      "likes": 76,
-      "comments": 13,
-      "url": "https://youtube.com/watch?v=5QUOxPiG27Q"
+      "id": "tXdSkYgCAGI",
+      "title": "CarX Drift Racing Online 2: Real-Time Top-32 with developers (Ru + Eng)",
+      "published_at": "2026-11-28T03:19:02Z",
+      "views": 5098,
+      "likes": 54,
+      "comments": 2,
+      "url": "https://youtube.com/watch?v=tXdSkYgCAGI"
     },
     {
       "id": "fQ4WFJyJCoo",
@@ -3520,7 +3547,7 @@
       "id": "RST6E3fu2Zg",
       "title": "CarX Drift Racing 2 1.28.0 Update: Zephyr is here",
       "published_at": "2023-10-24T13:50:37Z",
-      "views": 5063,
+      "views": 5064,
       "likes": 412,
       "comments": 23,
       "url": "https://youtube.com/watch?v=RST6E3fu2Zg"
@@ -3529,19 +3556,10 @@
       "id": "_k8kBQoIxQQ",
       "title": "Vibe check! #carxstreet",
       "published_at": "2025-06-16T19:49:44Z",
-      "views": 5015,
+      "views": 5016,
       "likes": 385,
       "comments": 23,
       "url": "https://youtube.com/watch?v=_k8kBQoIxQQ"
-    },
-    {
-      "id": "tXdSkYgCAGI",
-      "title": "CarX Drift Racing Online 2: Real-Time Top-32 with developers (Ru + Eng)",
-      "published_at": "2026-11-28T03:19:02Z",
-      "views": 4954,
-      "likes": 54,
-      "comments": 2,
-      "url": "https://youtube.com/watch?v=tXdSkYgCAGI"
     },
     {
       "id": "az5Yw1dVKas",
@@ -3670,6 +3688,15 @@
       "url": "https://youtube.com/watch?v=e3v74ajFIxI"
     },
     {
+      "id": "bL3W1F7WvXo",
+      "title": "CarX Drift Racing Online 2 on Steam Autumn Sale!",
+      "published_at": "2026-10-07T13:14:20Z",
+      "views": 4357,
+      "likes": 127,
+      "comments": 11,
+      "url": "https://youtube.com/watch?v=bL3W1F7WvXo"
+    },
+    {
       "id": "-rmdUlbfQWU",
       "title": "CarX Drift Racing 2: \"All Stars\" Event",
       "published_at": "2024-07-22T15:32:18Z",
@@ -3679,19 +3706,10 @@
       "url": "https://youtube.com/watch?v=-rmdUlbfQWU"
     },
     {
-      "id": "bL3W1F7WvXo",
-      "title": "CarX Drift Racing Online 2 on Steam Autumn Sale!",
-      "published_at": "2026-10-07T13:14:20Z",
-      "views": 4343,
-      "likes": 127,
-      "comments": 11,
-      "url": "https://youtube.com/watch?v=bL3W1F7WvXo"
-    },
-    {
       "id": "zA2XThrJU_w",
       "title": "CarX Drift Racing 3: Стрим с разработчиками",
       "published_at": "2026-03-03T04:08:12Z",
-      "views": 4328,
+      "views": 4334,
       "likes": 94,
       "comments": 17,
       "url": "https://youtube.com/watch?v=zA2XThrJU_w"
@@ -3700,7 +3718,7 @@
       "id": "eutwMd1B4Ks",
       "title": "CarX Drift Racing 3: Developer Q&A Stream",
       "published_at": "2025-12-13T03:05:07Z",
-      "views": 4203,
+      "views": 4206,
       "likes": 109,
       "comments": 21,
       "url": "https://youtube.com/watch?v=eutwMd1B4Ks"
@@ -3718,19 +3736,10 @@
       "id": "tvKCRvBYx9g",
       "title": "CarX Drift Racing 3: Прохождение одиночной кампании",
       "published_at": "2025-10-04T06:00:37Z",
-      "views": 3968,
+      "views": 3969,
       "likes": 111,
       "comments": 8,
       "url": "https://youtube.com/watch?v=tvKCRvBYx9g"
-    },
-    {
-      "id": "PAPgh7pUCKQ",
-      "title": "CarX Drift Racing 3: Developer stream",
-      "published_at": "2025-11-08T03:39:26Z",
-      "views": 3885,
-      "likes": 138,
-      "comments": 15,
-      "url": "https://youtube.com/watch?v=PAPgh7pUCKQ"
     },
     {
       "id": "WbX4YTX9JN4",
@@ -3781,7 +3790,7 @@
       "id": "WleSz3Mo8_A",
       "title": "CarX Drift Racing 3: Над чем мы работаем прямо сейчас?",
       "published_at": "2026-03-13T03:50:34Z",
-      "views": 3695,
+      "views": 3696,
       "likes": 140,
       "comments": 33,
       "url": "https://youtube.com/watch?v=WleSz3Mo8_A"
@@ -3790,7 +3799,7 @@
       "id": "cyFYezuOExU",
       "title": "CarX Drift Racing 3: Новое обновление с командой разработки",
       "published_at": "2026-07-23T04:47:34Z",
-      "views": 3684,
+      "views": 3685,
       "likes": 94,
       "comments": 9,
       "url": "https://youtube.com/watch?v=cyFYezuOExU"
@@ -3808,7 +3817,7 @@
       "id": "WAbBzBj1Pvc",
       "title": "CarX Street: Стрим с разработчиками",
       "published_at": "2025-11-15T04:48:21Z",
-      "views": 3665,
+      "views": 3667,
       "likes": 110,
       "comments": 16,
       "url": "https://youtube.com/watch?v=WAbBzBj1Pvc"
@@ -3817,19 +3826,10 @@
       "id": "WAbBzBj1Pvc",
       "title": "CarX Street: Стрим с разработчиками",
       "published_at": "2025-11-15T04:48:21Z",
-      "views": 3665,
+      "views": 3667,
       "likes": 110,
       "comments": 16,
       "url": "https://youtube.com/watch?v=WAbBzBj1Pvc"
-    },
-    {
-      "id": "83DsNdlI4ME",
-      "title": "👀 What's next for the CarX Street update?",
-      "published_at": "2026-12-07T14:20:44Z",
-      "views": 3648,
-      "likes": 485,
-      "comments": 125,
-      "url": "https://youtube.com/watch?v=83DsNdlI4ME"
     },
     {
       "id": "8bi0mxRP6vg",
@@ -3853,7 +3853,7 @@
       "id": "jSufhsGIKkc",
       "title": "CarX Drift Racing 3: Обновление 1.18.0 с командой разработки",
       "published_at": "2026-11-11T16:29:50Z",
-      "views": 3517,
+      "views": 3524,
       "likes": 55,
       "comments": 3,
       "url": "https://youtube.com/watch?v=jSufhsGIKkc"
@@ -3868,6 +3868,15 @@
       "url": "https://youtube.com/watch?v=wvxe2wlz78M"
     },
     {
+      "id": "ma3Ezw-cL78",
+      "title": "Get the CarX Drift Racing Online 2 vibe!",
+      "published_at": "2026-05-02T16:32:28Z",
+      "views": 3393,
+      "likes": 86,
+      "comments": 5,
+      "url": "https://youtube.com/watch?v=ma3Ezw-cL78"
+    },
+    {
       "id": "jfupDJWBQo0",
       "title": "CarX Drift Racing 3: Developer Stream",
       "published_at": "2026-07-02T16:00:15Z",
@@ -3880,7 +3889,7 @@
       "id": "hc9xL89c1Qw",
       "title": "CarX Drift Racing 3: Дуэли и настройки",
       "published_at": "2025-08-30T03:04:35Z",
-      "views": 3289,
+      "views": 3290,
       "likes": 91,
       "comments": 7,
       "url": "https://youtube.com/watch?v=hc9xL89c1Qw"
@@ -3889,7 +3898,7 @@
       "id": "lsTxJAYBdE4",
       "title": "Introducing the M92 in CarX Drift Racing Online 2!",
       "published_at": "2026-04-30T13:59:18Z",
-      "views": 3251,
+      "views": 3252,
       "likes": 128,
       "comments": 8,
       "url": "https://youtube.com/watch?v=lsTxJAYBdE4"
@@ -3925,7 +3934,7 @@
       "id": "UUMgGARNan0",
       "title": "CarX Drift Racing 3: Дуэли с разработчиками",
       "published_at": "2025-09-27T04:14:25Z",
-      "views": 3072,
+      "views": 3073,
       "likes": 114,
       "comments": 3,
       "url": "https://youtube.com/watch?v=UUMgGARNan0"
@@ -3943,7 +3952,7 @@
       "id": "K9Yn4yyk0U8",
       "title": "CarX Drift Racing 3: Обновление 1.7.0",
       "published_at": "2025-11-26T03:29:42Z",
-      "views": 2944,
+      "views": 2946,
       "likes": 76,
       "comments": 14,
       "url": "https://youtube.com/watch?v=K9Yn4yyk0U8"
@@ -4006,7 +4015,7 @@
       "id": "5XR4SvJRQ1Y",
       "title": "CarX Drift Racing 3: Стрим с командой разработки",
       "published_at": "2026-07-02T05:03:28Z",
-      "views": 2650,
+      "views": 2651,
       "likes": 81,
       "comments": 16,
       "url": "https://youtube.com/watch?v=5XR4SvJRQ1Y"
@@ -4033,7 +4042,7 @@
       "id": "oo8pslyH0xY",
       "title": "CarX Drift Racing Online 2: Стрим с разработчиками",
       "published_at": "2026-05-14T05:02:02Z",
-      "views": 2545,
+      "views": 2546,
       "likes": 100,
       "comments": 6,
       "url": "https://youtube.com/watch?v=oo8pslyH0xY"
@@ -4042,7 +4051,7 @@
       "id": "oo8pslyH0xY",
       "title": "CarX Drift Racing Online 2: Стрим с разработчиками",
       "published_at": "2026-05-14T05:02:02Z",
-      "views": 2545,
+      "views": 2546,
       "likes": 100,
       "comments": 6,
       "url": "https://youtube.com/watch?v=oo8pslyH0xY"
@@ -4188,22 +4197,22 @@
       [
         "age13-17",
         "female",
-        0
+        0.1
       ],
       [
         "age13-17",
         "male",
-        9.2
+        9.3
       ],
       [
         "age18-24",
         "female",
-        0.5
+        0.6
       ],
       [
         "age18-24",
         "male",
-        22.5
+        22.4
       ],
       [
         "age25-34",
@@ -4213,7 +4222,7 @@
       [
         "age25-34",
         "male",
-        38.2
+        38.1
       ],
       [
         "age35-44",
@@ -4223,7 +4232,7 @@
       [
         "age35-44",
         "male",
-        15.4
+        15.5
       ],
       [
         "age45-54",
@@ -4243,7 +4252,7 @@
       [
         "age55-64",
         "male",
-        0.7
+        0.8
       ],
       [
         "age65-",
@@ -4259,111 +4268,111 @@
     "geography": [
       [
         "IN",
-        38258
+        38663
       ],
       [
         "ID",
-        21457
+        21595
       ],
       [
         "US",
-        12031
+        12123
       ],
       [
         "RU",
-        11809
+        12017
       ],
       [
         "JP",
-        10253
+        10312
       ],
       [
         "BR",
-        7869
+        7927
       ],
       [
         "TR",
-        3437
+        3440
       ],
       [
         "DE",
-        3228
+        3347
       ],
       [
         "MY",
-        3185
+        3253
       ],
       [
         "PH",
-        2985
+        3040
       ]
     ],
     "devices": [
       [
         "DESKTOP",
-        33106
+        33641
       ],
       [
         "TV",
-        28511
+        28928
       ],
       [
         "MOBILE",
-        415663
+        415499
       ],
       [
         "TABLET",
-        20717
+        20757
       ]
     ],
     "operating_systems": [
       [
         "ANDROID",
-        408266
+        408186
       ],
       [
         "IOS",
-        38541
+        38808
       ],
       [
         "WINDOWS",
-        29720
+        30232
       ],
       [
         "SMART_TV",
-        5090
+        5173
       ],
       [
         "ROKUOS",
-        3713
+        3684
       ],
       [
         "WEBOS",
-        2390
+        2463
       ],
       [
         "MACINTOSH",
-        2387
+        2392
       ],
       [
         "PLAYSTATION",
-        1811
+        1752
       ],
       [
         "XBOX",
-        1293
+        1263
       ],
       [
         "AMAZON_FIREOS",
-        1187
+        1213
       ],
       [
         "VIDAA",
-        492
+        504
       ],
       [
         "CHROME_OS",
-        356
+        357
       ],
       [
         "NINTENDO_SWITCH",
@@ -4371,73 +4380,73 @@
       ],
       [
         "APPLE_TVOS",
-        80
+        86
       ],
       [
         "LINUX",
-        78
+        82
       ]
     ],
     "traffic_sources": [
       [
         "ADVERTISING",
-        275157
+        273411
       ],
       [
         "YT_SEARCH",
-        110944
+        111991
       ],
       [
         "SUBSCRIBER",
-        49655
+        51289
       ],
       [
         "YT_CHANNEL",
-        22554
+        22861
       ],
       [
         "EXT_URL",
-        18126
+        17852
       ],
       [
         "SHORTS",
-        8885
+        8669
       ],
       [
         "NOTIFICATION",
-        4197
+        4189
       ],
       [
         "NO_LINK_OTHER",
-        3626
+        3692
       ],
       [
         "RELATED_VIDEO",
-        2129
+        2128
       ],
       [
         "YT_OTHER_PAGE",
-        1611
+        1629
       ]
     ],
     "subscribed_status": [
       [
         "UNSUBSCRIBED",
-        431517
+        431869
       ],
       [
         "SUBSCRIBED",
-        66772
+        67244
       ]
     ],
     "sharing_services": [
       [
         "COPY_PASTE",
-        249
+        255
       ],
       [
         "OTHER",
-        140
+        142
       ],
       [
         "WHATS_APP",
@@ -4453,7 +4462,7 @@
       ],
       [
         "FACEBOOK",
-        9
+        10
       ],
       [
         "FACEBOOK_MESSENGER",
@@ -4473,11 +4482,11 @@
       ]
     ],
     "engagement": {
-      "estimated_minutes_watched": 119407,
+      "estimated_minutes_watched": 119579,
       "average_view_duration_seconds": 41,
-      "average_view_percentage": 9.87,
-      "subscribers_gained": 9828,
-      "subscribers_lost": 2907
+      "average_view_percentage": 9.8,
+      "subscribers_gained": 9882,
+      "subscribers_lost": 2887
     },
     "impressions": {
       "impressions": 0,
@@ -4490,503 +4499,503 @@
       "curve": [
         [
           0.01,
-          0.945,
-          0.31715
+          0.9448000000000001,
+          0.31589999999999996
         ],
         [
           0.02,
-          0.9245,
-          0.2863
+          0.9244,
+          0.28495000000000004
         ],
         [
           0.03,
-          0.9073,
-          0.25705
+          0.9075,
+          0.25565000000000004
         ],
         [
           0.04,
-          0.8347,
-          0.23304999999999998
+          0.8342,
+          0.23160000000000003
         ],
         [
           0.05,
-          0.8142,
-          0.2158
+          0.8133,
+          0.21434999999999998
         ],
         [
           0.06,
-          0.7823,
-          0.20475
+          0.7820999999999999,
+          0.20335000000000003
         ],
         [
           0.07,
-          0.7593000000000001,
-          0.19835000000000003
+          0.7589,
+          0.19695000000000001
         ],
         [
           0.08,
-          0.7502,
-          0.19480000000000003
+          0.7493000000000001,
+          0.19345
         ],
         [
           0.09,
-          0.7286,
-          0.19305
+          0.728,
+          0.19175000000000003
         ],
         [
           0.1,
-          0.7216,
-          0.19245
+          0.7208,
+          0.1911
         ],
         [
           0.11,
-          0.7067,
-          0.1926
+          0.7059000000000001,
+          0.19124999999999998
         ],
         [
           0.12,
-          0.7005,
-          0.19335000000000002
+          0.6997,
+          0.19195
         ],
         [
           0.13,
-          0.6959000000000001,
-          0.1946
+          0.6953,
+          0.19315
         ],
         [
           0.14,
-          0.6876000000000001,
-          0.1961
+          0.6873999999999999,
+          0.1946
         ],
         [
           0.15,
-          0.6919,
-          0.19774999999999998
+          0.6920999999999999,
+          0.19619999999999999
         ],
         [
           0.16,
-          0.6833,
-          0.19940000000000002
+          0.6831999999999999,
+          0.19780000000000003
         ],
         [
           0.17,
           0.6778,
-          0.20085000000000003
+          0.19920000000000004
         ],
         [
           0.18,
-          0.67,
-          0.2021
+          0.6701,
+          0.20039999999999997
         ],
         [
           0.19,
-          0.6607,
-          0.203
+          0.6601,
+          0.20129999999999998
         ],
         [
           0.2,
-          0.6554000000000001,
-          0.2036
+          0.6544,
+          0.20190000000000002
         ],
         [
           0.21,
-          0.6436,
-          0.20405
+          0.6428,
+          0.20229999999999998
         ],
         [
           0.22,
-          0.6382,
-          0.20445000000000002
+          0.6378,
+          0.2027
         ],
         [
           0.23,
-          0.6309,
-          0.20489999999999997
+          0.63,
+          0.20315
         ],
         [
           0.24,
-          0.6261,
-          0.20555
+          0.6251,
+          0.20379999999999998
         ],
         [
           0.25,
-          0.6225999999999999,
-          0.20649999999999996
+          0.6217,
+          0.20475
         ],
         [
           0.26,
-          0.6162,
-          0.20775
+          0.6157,
+          0.20600000000000002
         ],
         [
           0.27,
-          0.6138,
-          0.20929999999999999
+          0.6131,
+          0.20755
         ],
         [
           0.28,
-          0.6017,
-          0.21105000000000002
+          0.601,
+          0.20929999999999999
         ],
         [
           0.29,
-          0.5878,
-          0.21289999999999998
+          0.5871999999999999,
+          0.21115
         ],
         [
           0.3,
-          0.6306,
-          0.2147
+          0.6297,
+          0.21289999999999998
         ],
         [
           0.31,
-          0.6203,
-          0.2163
+          0.6198,
+          0.21445000000000003
         ],
         [
           0.32,
-          0.6029,
-          0.21750000000000003
+          0.6023,
+          0.2156
         ],
         [
           0.33,
-          0.5786,
-          0.21815
-        ],
-        [
-          0.34,
-          0.5642,
-          0.21825
-        ],
-        [
-          0.35,
-          0.5488000000000001,
-          0.2178
-        ],
-        [
-          0.36,
-          0.5336,
-          0.21690000000000004
-        ],
-        [
-          0.37,
-          0.5226,
-          0.21565
-        ],
-        [
-          0.38,
-          0.5109,
-          0.21434999999999998
-        ],
-        [
-          0.39,
-          0.5024000000000001,
-          0.2131
-        ],
-        [
-          0.4,
-          0.4905,
-          0.21215
-        ],
-        [
-          0.41,
-          0.4794,
-          0.21155000000000002
-        ],
-        [
-          0.42,
-          0.4714,
-          0.21140000000000003
-        ],
-        [
-          0.43,
-          0.46240000000000003,
-          0.2117
-        ],
-        [
-          0.44,
-          0.4654,
-          0.21245000000000003
-        ],
-        [
-          0.45,
-          0.4703,
-          0.21350000000000002
-        ],
-        [
-          0.46,
-          0.4645,
-          0.2148
-        ],
-        [
-          0.47,
-          0.4546,
+          0.5770000000000001,
           0.2162
         ],
         [
+          0.34,
+          0.5626,
+          0.21625
+        ],
+        [
+          0.35,
+          0.5473,
+          0.21575
+        ],
+        [
+          0.36,
+          0.5318999999999999,
+          0.21475
+        ],
+        [
+          0.37,
+          0.521,
+          0.21350000000000002
+        ],
+        [
+          0.38,
+          0.5096,
+          0.2121
+        ],
+        [
+          0.39,
+          0.5008,
+          0.21075
+        ],
+        [
+          0.4,
+          0.48950000000000005,
+          0.2097
+        ],
+        [
+          0.41,
+          0.47840000000000005,
+          0.20899999999999996
+        ],
+        [
+          0.42,
+          0.46990000000000004,
+          0.2087
+        ],
+        [
+          0.43,
+          0.46020000000000005,
+          0.20890000000000003
+        ],
+        [
+          0.44,
+          0.4633,
+          0.20950000000000002
+        ],
+        [
+          0.45,
+          0.46740000000000004,
+          0.21039999999999998
+        ],
+        [
+          0.46,
+          0.4617,
+          0.21155000000000002
+        ],
+        [
+          0.47,
+          0.4514,
+          0.21289999999999998
+        ],
+        [
           0.48,
-          0.44329999999999997,
-          0.2178
+          0.43979999999999997,
+          0.21434999999999998
         ],
         [
           0.49,
-          0.439,
-          0.21949999999999997
+          0.4355,
+          0.21600000000000003
         ],
         [
           0.5,
-          0.4313,
-          0.22144999999999998
+          0.4278,
+          0.21785
         ],
         [
           0.51,
-          0.4275,
-          0.22375
+          0.42450000000000004,
+          0.22010000000000002
         ],
         [
           0.52,
-          0.4266,
-          0.22649999999999998
+          0.4233,
+          0.2228
         ],
         [
           0.53,
-          0.42229999999999995,
-          0.22999999999999998
+          0.41869999999999996,
+          0.22614999999999996
         ],
         [
           0.54,
-          0.4205,
-          0.23425
+          0.4171,
+          0.2303
         ],
         [
           0.55,
-          0.41619999999999996,
-          0.2395
+          0.413,
+          0.2354
         ],
         [
           0.56,
-          0.4142,
-          0.24574999999999997
+          0.4111,
+          0.24155
         ],
         [
           0.57,
-          0.40490000000000004,
-          0.2531
+          0.4018,
+          0.24875000000000003
         ],
         [
           0.58,
-          0.4003,
-          0.26139999999999997
+          0.3969,
+          0.25695
         ],
         [
           0.59,
-          0.4361,
-          0.27054999999999996
+          0.4324,
+          0.266
         ],
         [
           0.6,
-          0.4329,
-          0.28035
+          0.4292,
+          0.2758
         ],
         [
           0.61,
-          0.4289,
-          0.29065
+          0.4253,
+          0.2861
         ],
         [
           0.62,
-          0.41969999999999996,
-          0.3012
+          0.41609999999999997,
+          0.2967
         ],
         [
           0.63,
-          0.40759999999999996,
-          0.31184999999999996
+          0.4046,
+          0.3075
         ],
         [
           0.64,
-          0.40090000000000003,
-          0.32255
+          0.3978,
+          0.3184
         ],
         [
           0.65,
-          0.38670000000000004,
-          0.33340000000000003
+          0.3843,
+          0.32945
         ],
         [
           0.66,
-          0.3812,
-          0.3446
+          0.3784,
+          0.34085
         ],
         [
           0.67,
-          0.3728,
-          0.3564
+          0.3699,
+          0.3528
         ],
         [
           0.68,
-          0.3674,
-          0.369
+          0.36460000000000004,
+          0.36560000000000004
         ],
         [
           0.69,
-          0.36310000000000003,
-          0.38265
+          0.3605,
+          0.3794
         ],
         [
           0.7,
-          0.35719999999999996,
-          0.39735
+          0.3544,
+          0.3942
         ],
         [
           0.71,
-          0.3517,
-          0.41300000000000003
+          0.3493,
+          0.4099
         ],
         [
           0.72,
-          0.3457,
-          0.4292
+          0.3429,
+          0.4262
         ],
         [
           0.73,
-          0.3404,
-          0.4455
+          0.3375,
+          0.44255
         ],
         [
           0.74,
-          0.3554,
-          0.46145
+          0.35240000000000005,
+          0.45855
         ],
         [
           0.75,
-          0.3508,
-          0.4765
+          0.3478,
+          0.4736
         ],
         [
           0.76,
-          0.3497,
-          0.49025
+          0.3469,
+          0.48745
         ],
         [
           0.77,
-          0.3411,
-          0.5026
+          0.3381,
+          0.4998
         ],
         [
           0.78,
-          0.3358,
-          0.5135
+          0.3329,
+          0.51065
         ],
         [
           0.79,
-          0.3307,
-          0.52295
+          0.3276,
+          0.5201
         ],
         [
           0.8,
-          0.3251,
-          0.53125
+          0.3223,
+          0.52835
         ],
         [
           0.81,
-          0.3206,
-          0.5385
+          0.3178,
+          0.53555
         ],
         [
           0.82,
-          0.3156,
-          0.545
+          0.3129,
+          0.542
         ],
         [
           0.83,
-          0.3119,
-          0.5509
+          0.3094,
+          0.5478
         ],
         [
           0.84,
-          0.3086,
-          0.55635
+          0.3063,
+          0.55315
         ],
         [
           0.85,
-          0.3057,
-          0.56145
+          0.3032,
+          0.55815
         ],
         [
           0.86,
-          0.3024,
-          0.56625
+          0.3,
+          0.56285
         ],
         [
           0.87,
-          0.29969999999999997,
-          0.5708
+          0.297,
+          0.5673
         ],
         [
           0.88,
-          0.2995,
-          0.57495
+          0.29719999999999996,
+          0.5714
         ],
         [
           0.89,
-          0.3066,
-          0.57875
+          0.3043,
+          0.57515
         ],
         [
           0.9,
-          0.3018,
-          0.58215
+          0.2995,
+          0.5786
         ],
         [
           0.91,
-          0.293,
-          0.5851999999999999
+          0.29059999999999997,
+          0.58165
         ],
         [
           0.92,
-          0.2864,
-          0.5879
+          0.2839,
+          0.5844
         ],
         [
           0.93,
-          0.2792,
-          0.59045
+          0.27699999999999997,
+          0.58705
         ],
         [
           0.94,
-          0.2693,
-          0.59305
+          0.2673,
+          0.5897
         ],
         [
           0.95,
-          0.2616,
-          0.59585
+          0.25920000000000004,
+          0.5926
         ],
         [
           0.96,
-          0.25239999999999996,
-          0.59905
+          0.25,
+          0.59585
         ],
         [
           0.97,
-          0.2526,
-          0.6027
+          0.2501,
+          0.5995
         ],
         [
           0.98,
-          0.2528,
-          0.60655
+          0.2503,
+          0.60345
         ],
         [
           0.99,
-          0.25370000000000004,
-          0.61035
+          0.25129999999999997,
+          0.60725
         ],
         [
           1,
-          0.2534,
-          0.61375
+          0.251,
+          0.61065
         ]
       ]
     }
